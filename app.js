@@ -230,6 +230,8 @@
   function renderPictograph(ch) {
     var imgs = $('#pictograph-img');
     var hint = $('#pictograph-hint');
+    var big = $('#pictograph-bigchar');
+    big.textContent = ch;
     var data = (window.PICTOGRAPHS || {})[ch];
     if (data) {
       imgs.innerHTML = data.svg;

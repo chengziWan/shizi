@@ -149,16 +149,22 @@ svg { width: 1em; height: 1em; fill: currentColor; display: block; }
   border: 3px solid #f0c9a6; border-radius: 12px; overflow: hidden; flex: 0 0 auto;
 }
 .pictograph-card {
-  width: 150px; min-height: 232px; background: #fffaf3;
-  border: 2px solid #f6dfc7; border-radius: 14px; padding: 12px 10px;
-  display: flex; flex-direction: column; align-items: center; box-sizing: border-box;
+  width: 232px; min-height: 232px; background: #eaf5d6;
+  border: 2px solid #cfe3a8; border-radius: 14px; padding: 10px 12px 12px;
+  display: flex; flex-direction: column; box-sizing: border-box;
 }
-.pictograph-title { font-size: 12px; font-weight: 800; color: var(--orange-deep); margin-bottom: 8px; text-align: center; }
-.pictograph-img { width: 100%; flex: 1; display: grid; place-items: center; }
-.pictograph-img svg { width: 100%; max-width: 118px; height: auto; }
+.pictograph-main { display: flex; align-items: center; flex: 1; gap: 4px; }
+.pictograph-bigchar {
+  font-family: "STKaiti", "KaiTi", "楷体", "Kaiti SC", serif;
+  font-size: 104px; line-height: 1; font-weight: 700; color: #1d1d1b;
+  flex: 0 0 auto; width: 104px; text-align: center;
+}
+.pictograph-img { flex: 1; min-width: 0; display: grid; place-items: center; }
+.pictograph-img svg { width: 100%; height: auto; max-height: 120px; }
 .pictograph-hint {
-  font-size: 12px; line-height: 1.5; color: var(--ink); text-align: center;
-  margin-top: 8px; padding: 7px 8px; background: #fff; border-radius: 10px; width: 100%; box-sizing: border-box;
+  font-size: 12px; line-height: 1.5; color: #4a5a33; text-align: center;
+  margin-top: 6px; padding: 6px 8px; background: rgba(255,255,255,.7);
+  border-radius: 10px; width: 100%; box-sizing: border-box;
 }
 .grid-h, .grid-v, .grid-d1, .grid-d2 { position: absolute; background: #f4d7bd; }
 .grid-h { left: 0; right: 0; top: 50%; height: 2px; }
@@ -266,14 +272,23 @@ svg { width: 1em; height: 1em; fill: currentColor; display: block; }
   .brand-sub { display: none; }
   .option-grid { grid-template-columns: 1fr 1fr; }
 }
+@media (max-width: 620px) {
+  .char-visual-row { flex-wrap: wrap; gap: 12px; }
+  .pictograph-card {
+    width: 100%; min-height: 150px; flex-direction: column; align-items: stretch;
+    gap: 6px; padding: 12px 14px;
+  }
+  .pictograph-main { justify-content: center; gap: 16px; }
+  .pictograph-bigchar { font-size: 88px; width: 88px; }
+  .pictograph-img { flex: 0 0 128px; width: 128px; }
+  .pictograph-img svg { max-height: 116px; }
+  .pictograph-hint { flex: none; margin-top: 2px; text-align: center; }
+}
 @media (max-width: 480px) {
   .hero h1 { font-size: 26px; } .hero p { font-size: 14px; }
   .tianzige { width: 176px; height: 176px; } .ghost-char { font-size: 132px; }
-  .char-visual-row { gap: 10px; }
-  .pictograph-card { width: 128px; min-height: 176px; padding: 9px 7px; }
-  .pictograph-title { font-size: 11px; }
-  .pictograph-hint { font-size: 11px; padding: 6px; }
-  .pictograph-img svg { max-width: 104px; }
+  .char-visual-row { justify-content: center; }
+  .pictograph-bigchar { font-size: 76px; width: 76px; }
   .card { padding: 20px; }
   .option { padding: 16px 8px; font-size: 22px; }
 }
