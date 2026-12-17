@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>字宝乐园 · 识字拼音</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+
+  <header class="topbar">
+    <button class="icon-btn" id="btn-home" aria-label="返回首页">
+      <svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+    </button>
+    <div class="brand">
+      <div class="brand-mark">字</div>
+      <div>
+        <div class="brand-name">字宝乐园</div>
+        <div class="brand-sub">洪恩识字拼音 · 启蒙版</div>
+      </div>
+    </div>
+    <div class="star-counter" title="我的星星">
+      <svg viewBox="0 0 24 24"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4 6.2 20.5l1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+      <span id="star-count">0</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="view active" id="view-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">今天也来认识新朋友吧</div>
+          <h1>一个字，一个故事</h1>
+          <p>跟着笔顺写一写，再闯关考一考。每学会一个字，就点亮一颗星。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="btn-continue">继续学习</button>
+            <button class="btn btn-ghost" id="btn-quick-quiz">随机闯关</button>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-card art-card-a">天</div>
+          <div class="art-card art-card-b">山</div>
+          <div class="art-card art-card-c">水</div>
+          <div class="art-spark s1"></div><div class="art-spark s2"></div><div class="art-spark s3"></div>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2>课程地图</h2>
+          <p class="muted">从最简单的九个基础字出发，一课一课往前走</p>
+        </div>
+        <button class="text-btn" id="btn-reset">重置进度</button>
+      </div>
+      <div class="lesson-grid" id="lesson-grid"></div>
+
+      <div class="section-head" style="margin-top:30px">
+        <div>
+          <h2>我的字卡</h2>
+          <p class="muted" id="learned-summary">还没有学会的字，快去第一课看看吧</p>
+        </div>
+      </div>
+      <div class="learned-strip" id="learned-strip"></div>
+    </section>
+
+    <!-- LEARN -->
+    <section class="view" id="view-learn">
+      <div class="learn-head">
+        <div>
+          <div class="eyebrow" id="learn-lesson-title">启蒙基础字</div>
+          <h2 id="learn-progress-title">第 1 / 10 个字</h2>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="learn-progress"></div></div>
+      </div>
+
+      <div class="learn-layout">
+        <div class="card main-card">
+          <div class="char-stage">
+            <div class="pinyin-badge" id="char-pinyin">yī</div>
+            <div class="tianzige">
+              <div class="grid-h"></div><div class="grid-v"></div><div class="grid-d1"></div><div class="grid-d2"></div>
+              <div class="ghost-char" id="ghost-char">一</div>
+            </div>
+            <button class="speak-btn" id="btn-speak-char" aria-label="读这个字">
+              <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.2-3.9v7.8a4.5 4.5 0 0 0 2.2-3.9zm-2.2-8v2.1a7 7 0 0 1 0 11.8V20a9 9 0 0 0 0-16z"/></svg>
+              听一听
+            </button>
+          </div>
+          <div class="char-info">
+            <div class="info-row">
+              <span class="label">组词</span>
+              <div class="word-line"><b id="char-word">一个</b><span id="word-pinyin">yī gè</span></div>
+              <button class="mini-speak" data-speak="word" aria-label="读词语">
+                <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.2-3.9v7.8a4.5 4.5 0 0 0 2.2-3.9z"/></svg>
+              </button>
+            </div>
+            <div class="info-row sentence-row">
+              <span class="label">例句</span>
+              <div class="sentence" id="char-sentence">一个人。</div>
+              <button class="mini-speak" data-speak="sentence" aria-label="读例句">
+                <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.2-3.9v7.8a4.5 4.5 0 0 0 2.2-3.9z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="side-stack">
+          <div class="card write-card">
+            <div class="card-title-row">
+              <div>
+                <h3>写一写</h3>
+                <p class="muted">先看笔顺，再自己描一遍</p>
+              </div>
+              <span class="step-chip" id="stroke-count">-- 画</span>
+            </div>
+            <div class="write-actions">
+              <button class="btn btn-soft" id="btn-demo">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> 笔顺演示
+              </button>
+              <button class="btn btn-soft" id="btn-trace">
+                <svg viewBox="0 0 24 24"><path d="M3 17.2 14.2 6l3.8 3.8L6.8 21H3zM16 4.2 17.8 2.4a1 1 0 0 1 1.4 0l2.4 2.4a1 1 0 0 1 0 1.4L20 10.2z"/></svg> 我来写
+              </button>
+            </div>
+            <div class="canvas-wrap" id="canvas-wrap">
+              <canvas id="trace-canvas"></canvas>
+              <div id="writer-target"></div>
+            </div>
+            <div class="write-tip" id="write-tip">点一下“笔顺演示”，看看这个字怎么写</div>
+          </div>
+
+          <div class="card nav-card">
+            <button class="btn btn-ghost" id="btn-prev-char">上一个</button>
+            <button class="btn btn-primary" id="btn-learned">我学会了</button>
+            <button class="btn btn-ghost" id="btn-next-char">下一个</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="view" id="view-quiz">
+      <div class="quiz-head">
+        <div>
+          <div class="eyebrow" id="quiz-lesson-title">闯关小测验</div>
+          <h2 id="quiz-progress-title">第 1 / 8 题</h2>
+        </div>
+        <div class="progress-track"><div class="progress-fill quiz-fill" id="quiz-progress"></div></div>
+      </div>
+      <div class="quiz-layout">
+        <div class="card quiz-card" id="quiz-card"></div>
+        <div class="quiz-side">
+          <div class="card tip-card">
+            <h3>小提示</h3>
+            <p id="quiz-tip">仔细听一听，再选出正确答案。答错了也没关系，我们再想一想。</p>
+          </div>
+          <button class="btn btn-ghost wide" id="btn-quiz-exit">先不考了</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULT -->
+    <section class="view" id="view-result">
+      <div class="result-card card">
+        <div class="result-stars" id="result-stars"></div>
+        <h1 id="result-title">太棒啦！</h1>
+        <p id="result-desc">你答对了 8 题，真是了不起。</p>
+        <div class="result-actions">
+          <button class="btn btn-primary" id="btn-result-again">再考一次</button>
+          <button class="btn btn-ghost" id="btn-result-home">回到课程地图</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <div id="confetti" class="confetti-layer"></div>
+</div>
+
+<script src="vendor/hanzi-writer.min.js"></script>
+<script src="data/lessons.js"></script>
+<script src="data/strokes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
