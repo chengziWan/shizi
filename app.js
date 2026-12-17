@@ -227,6 +227,19 @@
     renderChar();
   }
 
+  function renderPictograph(ch) {
+    var imgs = $('#pictograph-img');
+    var hint = $('#pictograph-hint');
+    var data = (window.PICTOGRAPHS || {})[ch];
+    if (data) {
+      imgs.innerHTML = data.svg;
+      hint.textContent = data.hint;
+    } else {
+      imgs.innerHTML = '';
+      hint.textContent = '想一想 ' + ch + ' 是什么意思';
+    }
+  }
+
   function renderChar() {
     var lesson = LESSONS[state.lessonIdx];
     var item = lesson.chars[state.charIdx];
@@ -238,6 +251,7 @@
     $('#char-word').textContent = item.word;
     $('#word-pinyin').textContent = item.wordPinyin;
     $('#char-sentence').textContent = item.sentence;
+    renderPictograph(item.char);
     $('#btn-learned').textContent = isLearned(item.char) ? '已学会，下一个' : '我学会了';
     $('#write-tip').textContent = '点一下“笔顺演示”，看看 ' + item.char + ' 怎么写';
     $('#btn-demo').classList.remove('active');

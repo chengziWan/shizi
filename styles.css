@@ -143,9 +143,22 @@ svg { width: 1em; height: 1em; fill: currentColor; display: block; }
   background: #fff0df; color: var(--orange-deep); border-radius: 999px;
   padding: 7px 20px; font-size: 21px; font-weight: 800; letter-spacing: 1px; margin-bottom: 14px;
 }
+.char-visual-row { display: flex; align-items: stretch; gap: 14px; justify-content: center; }
 .tianzige {
   width: 232px; height: 232px; position: relative; background: #fff;
-  border: 3px solid #f0c9a6; border-radius: 12px; overflow: hidden;
+  border: 3px solid #f0c9a6; border-radius: 12px; overflow: hidden; flex: 0 0 auto;
+}
+.pictograph-card {
+  width: 150px; min-height: 232px; background: #fffaf3;
+  border: 2px solid #f6dfc7; border-radius: 14px; padding: 12px 10px;
+  display: flex; flex-direction: column; align-items: center; box-sizing: border-box;
+}
+.pictograph-title { font-size: 12px; font-weight: 800; color: var(--orange-deep); margin-bottom: 8px; text-align: center; }
+.pictograph-img { width: 100%; flex: 1; display: grid; place-items: center; }
+.pictograph-img svg { width: 100%; max-width: 118px; height: auto; }
+.pictograph-hint {
+  font-size: 12px; line-height: 1.5; color: var(--ink); text-align: center;
+  margin-top: 8px; padding: 7px 8px; background: #fff; border-radius: 10px; width: 100%; box-sizing: border-box;
 }
 .grid-h, .grid-v, .grid-d1, .grid-d2 { position: absolute; background: #f4d7bd; }
 .grid-h { left: 0; right: 0; top: 50%; height: 2px; }
@@ -255,7 +268,12 @@ svg { width: 1em; height: 1em; fill: currentColor; display: block; }
 }
 @media (max-width: 480px) {
   .hero h1 { font-size: 26px; } .hero p { font-size: 14px; }
-  .tianzige { width: 200px; height: 200px; } .ghost-char { font-size: 150px; }
+  .tianzige { width: 176px; height: 176px; } .ghost-char { font-size: 132px; }
+  .char-visual-row { gap: 10px; }
+  .pictograph-card { width: 128px; min-height: 176px; padding: 9px 7px; }
+  .pictograph-title { font-size: 11px; }
+  .pictograph-hint { font-size: 11px; padding: 6px; }
+  .pictograph-img svg { max-width: 104px; }
   .card { padding: 20px; }
   .option { padding: 16px 8px; font-size: 22px; }
 }
