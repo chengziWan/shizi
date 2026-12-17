@@ -1,8 +1,8 @@
 (function () {
-  // Kid-friendly pictograph library. Each entry: SVG (self-contained) + a one-line hint.
+  // Kid-friendly pictograph library. Each entry: SVG (transparent, sits on the
+  // pale-green flashcard) + a one-line hint.
   function svg(inner, bg) {
     return '<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">' +
-      '<rect x="3" y="3" width="94" height="94" rx="20" fill="' + (bg || '#FFF4E8') + '"/>' +
       inner + '</svg>';
   }
   var O = '#FF8A3D', T = '#35BDA8', P = '#8A7AF0', Y = '#FFC857', R = '#EF6A5B', B = '#5B8DEF', G = '#7BC67E', BR = '#A9714B', DK = '#4A4256', WH = '#FFFFFF';
@@ -52,7 +52,7 @@
 
   // 第3课
   P['日'] = { svg: svg(sun(50, 50, 22, Y) + '<circle cx="50" cy="50" r="8" fill="#FFE082"/>'), hint: '圆圆的太阳，就是「日」' };
-  P['白'] = { svg: svg(cloud(20, 44, WH, 1.2) + '<path d="M18 62 q16 -8 32 0 t36 0" stroke="' + B + '" stroke-width="4" fill="none"/><rect x="8" y="8" width="84" height="78" rx="16" fill="none" stroke="#E6E1D8" stroke-width="3"/>'), hint: '白云的颜色，就是「白」' };
+  P['白'] = { svg: svg('<g transform="translate(20,44) scale(1.2)" fill="' + WH + '" stroke="#B9C4CE" stroke-width="2"><circle cx="0" cy="0" r="14"/><circle cx="16" cy="-6" r="18"/><circle cx="34" cy="2" r="13"/><rect x="-14" y="0" width="50" height="14" rx="7"/></g>'), hint: '白云的颜色，就是「白」' };
   P['女'] = { svg: svg('<circle cx="50" cy="30" r="12" fill="#FFE0B2"/><path d="M50 42 q-18 4 -18 28 q0 12 18 12 t18 -12 q0 -24 -18 -28z" fill="' + R + '"/><path d="M38 26 q12 -12 24 0" stroke="' + DK + '" stroke-width="4" fill="none"/>'), hint: '一个女孩子，就是「女」' };
   P['刀'] = { svg: svg('<path d="M20 62 L64 26 q10 -6 12 4 L74 44 L34 74z" fill="#D7DCE3" stroke="' + DK + '" stroke-width="3"/><rect x="16" y="60" width="20" height="10" rx="4" transform="rotate(-40 26 65)" fill="' + BR + '"/>'), hint: '能切东西的刀，就是「刀」' };
   P['马'] = { svg: svg('<ellipse cx="48" cy="54" rx="24" ry="16" fill="' + BR + '"/><path d="M64 46 q10 -4 12 -18 l8 -6 -2 18 q4 10 -6 16z" fill="' + BR + '"/><circle cx="70" cy="34" r="2.5" fill="' + DK + '"/><path d="M32 68 l-8 18 M60 68 l8 18 M28 52 q-12 8 -6 20 l8 -8" stroke="' + BR + '" stroke-width="6" fill="none" stroke-linecap="round"/>'), hint: '有鬃毛和长腿的马，就是「马」' };
@@ -66,7 +66,7 @@
   P['木'] = { svg: svg('<rect x="46" y="46" width="8" height="38" rx="3" fill="' + BR + '"/><circle cx="50" cy="40" r="22" fill="' + G + '"/><circle cx="34" cy="48" r="13" fill="#68B06C"/><circle cx="66" cy="48" r="13" fill="#68B06C"/>'), hint: '一棵长着枝叶的树，就是「木」' };
   P['鸟'] = { svg: svg('<ellipse cx="48" cy="56" rx="20" ry="16" fill="' + B + '"/><circle cx="62" cy="42" r="12" fill="' + B + '"/><polygon points="74,42 86,46 74,50" fill="' + O + '"/><circle cx="64" cy="40" r="2.5" fill="' + DK + '"/><path d="M40 58 q-18 6 -12 18 q10 -4 18 -10z" fill="#78B0F5"/><circle cx="36" cy="50" r="1.6" fill="' + DK + '"/>'), hint: '有翅膀会飞的鸟，就是「鸟」' };
   P['米'] = { svg: svg('<g fill="' + WH + '" stroke="#E4D8C0" stroke-width="1.5"><ellipse cx="38" cy="38" rx="8" ry="5" transform="rotate(-30 38 38)"/><ellipse cx="62" cy="40" rx="8" ry="5" transform="rotate(30 62 40)"/><ellipse cx="50" cy="54" rx="8" ry="5"/><ellipse cx="36" cy="68" rx="8" ry="5" transform="rotate(30 36 68)"/><ellipse cx="64" cy="68" rx="8" ry="5" transform="rotate(-30 64 68)"/></g>'), hint: '一粒粒白白的米，就是「米」' };
-  P['云'] = { svg: svg(cloud(28, 52, WH, 1.35) + '<rect x="8" y="8" width="84" height="78" rx="16" fill="#CDE7FF"/>'.replace('<rect x="8" y="8" width="84" height="78" rx="16" fill="#CDE7FF"/>', '')), bg: '#CDE7FF', hint: '天上飘着的白云，就是「云」' };
+  P['云'] = { svg: svg('<g transform="translate(24,50) scale(1.35)" fill="' + WH + '" stroke="#B9C4CE" stroke-width="2"><circle cx="0" cy="0" r="14"/><circle cx="16" cy="-6" r="18"/><circle cx="34" cy="2" r="13"/><rect x="-14" y="0" width="50" height="14" rx="7"/></g>'), hint: '天上飘着的白云，就是「云」' };
   P['伞'] = { svg: svg('<path d="M16 54 a34 34 0 0 1 68 0z" fill="' + R + '"/><path d="M16 54 q8 8 17 0 q8 8 17 0 q9 8 17 0 q8 8 17 0" fill="none" stroke="' + WH + '" stroke-width="3"/><line x1="50" y1="54" x2="50" y2="78" stroke="' + BR + '" stroke-width="4"/><path d="M50 78 q0 8 -8 8" stroke="' + BR + '" stroke-width="4" fill="none"/>'), hint: '下雨时撑的伞，就是「伞」' };
   P['鱼'] = { svg: svg('<ellipse cx="46" cy="52" rx="24" ry="15" fill="' + T + '"/><polygon points="68,52 88,36 88,68" fill="#2BA98F"/><circle cx="36" cy="48" r="3" fill="' + DK + '"/><path d="M20 52 q10 -12 20 0" stroke="' + WH + '" stroke-width="3" fill="none"/><circle cx="26" cy="30" r="3" fill="' + B + '"/><circle cx="34" cy="22" r="2" fill="' + B + '"/>'), hint: '水里游来游去的鱼，就是「鱼」' };
   P['瓜'] = { svg: svg('<circle cx="50" cy="56" r="26" fill="' + G + '"/><path d="M26 56 h48 M50 30 v52 M33 37 q34 38 0 38 M67 37 q-34 38 0 38" stroke="#3F8F43" stroke-width="2" fill="none"/><rect x="46" y="22" width="8" height="12" rx="3" fill="' + BR + '"/>'), hint: '圆圆的大西瓜，就是「瓜」' };
