@@ -79,9 +79,16 @@
         <div class="card main-card">
           <div class="char-stage">
             <div class="pinyin-badge" id="char-pinyin">yī</div>
-            <div class="tianzige">
-              <div class="grid-h"></div><div class="grid-v"></div><div class="grid-d1"></div><div class="grid-d2"></div>
-              <div class="ghost-char" id="ghost-char">一</div>
+            <div class="char-visual-row">
+              <div class="tianzige">
+                <div class="grid-h"></div><div class="grid-v"></div><div class="grid-d1"></div><div class="grid-d2"></div>
+                <div class="ghost-char" id="ghost-char">一</div>
+              </div>
+              <div class="pictograph-card">
+                <div class="pictograph-title">看一看，是什么意思</div>
+                <div class="pictograph-img" id="pictograph-img"></div>
+                <div class="pictograph-hint" id="pictograph-hint"></div>
+              </div>
             </div>
             <button class="speak-btn" id="btn-speak-char" aria-label="读这个字">
               <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.2-3.9v7.8a4.5 4.5 0 0 0 2.2-3.9zm-2.2-8v2.1a7 7 0 0 1 0 11.8V20a9 9 0 0 0 0-16z"/></svg>
@@ -182,6 +189,7 @@
 <script src="data/lessons.js"></script>
 <script src="data/strokes.js"></script>
 <script src="data/audio-manifest.js"></script>
+<script src="data/pictographs.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
