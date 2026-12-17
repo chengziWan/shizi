@@ -82,8 +82,54 @@
   }
 
   /* ---------------- speech ---------------- */
-  function speak(text, rate) {
-    if (!('speechSynthesis' in window) || !text) { toast('这台设备暂时不能朗读，跟着拼音读一读吧'); return; }
+  // Pre-generated audio is the primary path: works on every phone/tablet browser
+  // with no dependency on the device Speech Synthesis API (missing in many
+  // mobile in-app browsers). Falls back to the local TTS engine if a file is absent.
+  var AUDIO = window.AUDIO_MANIFEST || {};
+  var audioPlayer = new Audio();
+  audioPlayer.preload = 'auto';
+
+  function audioUrl(text) {
+    var name = AUDIO[text];
+    if (!name) return null;
+    // respect the GitHub Pages sub-path when hosted in a repository
+    var base = '';
+    var script = document.currentScript;
+    if (!script || !script.src) {
+      var scripts = document.getElementsByTagName('script');
+      script = scripts[scripts.length - 1];
+    }
+    if (script && script.src) {
+      var parts = script.src.split('/');
+      parts.pop();
+      base = parts.join('/');
+    }
+    return base + '/audio/' + name;
+  }
+
+  // quiet=true means an automatic read-aloud (no user gesture). Mobile browsers
+  // block autoplay, so failures here stay silent instead of showing a warning.
+  function speak(text, rate, quiet) {
+    if (!text) return;
+    var url = audioUrl(text);
+    if (url) {
+      try {
+        audioPlayer.pause();
+        audioPlayer.src = url;
+        audioPlayer.currentTime = 0;
+        var p = audioPlayer.play();
+        if (p && p.catch) p.catch(function () { speakLocal(text, rate, quiet); });
+        return;
+      } catch (e) { /* fall through to local TTS */ }
+    }
+    speakLocal(text, rate, quiet);
+  }
+
+  function speakLocal(text, rate, quiet) {
+    if (!('speechSynthesis' in window)) {
+      if (!quiet) toast('这台设备暂时不能朗读，跟着拼音读一读吧');
+      return;
+    }
     try {
       window.speechSynthesis.cancel();
       var u = new SpeechSynthesisUtterance(text);
@@ -97,6 +143,27 @@
     } catch (e) {}
   }
   window.speechSynthesis && window.speechSynthesis.getVoices();
+
+  // Unlock audio on the first user touch/click so later autoplay works on iOS.
+  (function unlockAudio() {
+    var done = false;
+    function unlock() {
+      if (done) return;
+      done = true;
+      try {
+        var s = audioPlayer.cloneNode();
+        s.muted = true;
+        s.src = audioUrl('一') || '';
+        var p = s.play();
+        if (p && p.catch) p.catch(function () {});
+        setTimeout(function () { s.pause(); }, 400);
+      } catch (e) {}
+      document.removeEventListener('touchstart', unlock);
+      document.removeEventListener('click', unlock);
+    }
+    document.addEventListener('touchstart', unlock, { passive: true });
+    document.addEventListener('click', unlock);
+  })();
 
   /* ---------------- home ---------------- */
   function renderHome() {
@@ -178,7 +245,7 @@
     state.traceMode = false;
     $('#writer-target').classList.remove('quiz-active');
     setupWriter(item.char);
-    speak(item.char);
+    speak(item.char, null, true);
   }
 
   function setupWriter(ch) {
@@ -384,7 +451,7 @@
     $('#btn-next-q').addEventListener('click', nextQuestion);
     var replay = $('#btn-replay');
     if (replay) replay.addEventListener('click', function () { speak(q.item.char); });
-    if (q.type === 'hear') setTimeout(function () { speak(q.item.char); }, 300);
+    if (q.type === 'hear') setTimeout(function () { speak(q.item.char, null, true); }, 300);
   }
 
   function answer(btn) {
