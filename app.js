@@ -232,14 +232,16 @@
     var hint = $('#pictograph-hint');
     var big = $('#pictograph-bigchar');
     big.textContent = ch;
+    var emoji = (window.PICTO_EMOJI || {})[ch];
     var data = (window.PICTOGRAPHS || {})[ch];
-    if (data) {
+    if (emoji) {
+      imgs.innerHTML = '<span class="pictograph-emoji">' + emoji + '</span>';
+    } else if (data) {
       imgs.innerHTML = data.svg;
-      hint.textContent = data.hint;
     } else {
       imgs.innerHTML = '';
-      hint.textContent = '想一想 ' + ch + ' 是什么意思';
     }
+    hint.textContent = data ? data.hint : ('想一想 ' + ch + ' 是什么意思');
   }
 
   function renderChar() {
