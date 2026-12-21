@@ -234,7 +234,10 @@
     big.textContent = ch;
     var emoji = (window.PICTO_EMOJI || {})[ch];
     var data = (window.PICTOGRAPHS || {})[ch];
-    if (emoji) {
+    var preferSvg = (window.PICTO_PREFER_SVG || []).indexOf(ch) >= 0;
+    if (preferSvg && data) {
+      imgs.innerHTML = data.svg;
+    } else if (emoji) {
       imgs.innerHTML = '<span class="pictograph-emoji">' + emoji + '</span>';
     } else if (data) {
       imgs.innerHTML = data.svg;
