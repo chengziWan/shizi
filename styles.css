@@ -161,6 +161,11 @@ svg { width: 1em; height: 1em; fill: currentColor; display: block; }
 }
 .pictograph-img { flex: 1; min-width: 0; display: grid; place-items: center; }
 .pictograph-img svg { width: 100%; height: auto; max-height: 120px; }
+.pictograph-emoji {
+  font-size: 84px; line-height: 1; text-align: center;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  filter: drop-shadow(0 3px 3px rgba(0,0,0,.08));
+}
 .pictograph-hint {
   font-size: 12px; line-height: 1.5; color: #4a5a33; text-align: center;
   margin-top: 6px; padding: 6px 8px; background: rgba(255,255,255,.7);
@@ -282,6 +287,7 @@ svg { width: 1em; height: 1em; fill: currentColor; display: block; }
   .pictograph-bigchar { font-size: 88px; width: 88px; }
   .pictograph-img { flex: 0 0 128px; width: 128px; }
   .pictograph-img svg { max-height: 116px; }
+  .pictograph-emoji { font-size: 76px; }
   .pictograph-hint { flex: none; margin-top: 2px; text-align: center; }
 }
 @media (max-width: 480px) {
