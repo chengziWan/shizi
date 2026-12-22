@@ -1,56 +1,14 @@
 [
   {
     "id": 1,
-    "title": "启蒙基础字",
+    "title": "第启蒙册 · 第1课",
     "chars": [
       {
-        "char": "一",
-        "pinyin": "yī",
-        "word": "一个",
-        "wordPinyin": "yī gè",
-        "sentence": "一个人。"
-      },
-      {
-        "char": "三",
-        "pinyin": "sān",
-        "word": "三个",
-        "wordPinyin": "sān gè",
-        "sentence": "三个人。"
-      },
-      {
-        "char": "人",
-        "pinyin": "rén",
-        "word": "大人",
-        "wordPinyin": "dà rén",
-        "sentence": "一个人。"
-      },
-      {
-        "char": "个",
-        "pinyin": "gè",
-        "word": "一个",
-        "wordPinyin": "yī gè",
-        "sentence": "一个人。"
-      },
-      {
-        "char": "大",
-        "pinyin": "dà",
-        "word": "大人",
-        "wordPinyin": "dà rén",
-        "sentence": "一个大人。"
-      },
-      {
-        "char": "山",
-        "pinyin": "shān",
-        "word": "大山",
-        "wordPinyin": "dà shān",
-        "sentence": "一座大山。"
-      },
-      {
-        "char": "上",
-        "pinyin": "shàng",
-        "word": "山上",
-        "wordPinyin": "shān shàng",
-        "sentence": "山上有一个人。"
+        "char": "二",
+        "pinyin": "èr",
+        "word": "第二",
+        "wordPinyin": "dì èr",
+        "sentence": "第二个。"
       },
       {
         "char": "下",
@@ -67,24 +25,59 @@
         "sentence": "比一比大小。"
       },
       {
-        "char": "二",
-        "pinyin": "èr",
-        "word": "第二",
-        "wordPinyin": "dì èr",
-        "sentence": "第二个。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个人。"
+      },
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "word": "大人",
+        "wordPinyin": "dà rén",
+        "sentence": "一个大人。"
+      },
+      {
+        "char": "个",
+        "pinyin": "gè",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个人。"
+      },
+      {
+        "char": "大",
+        "pinyin": "dà",
+        "word": "大人",
+        "wordPinyin": "dà rén",
+        "sentence": "三个大人。"
+      },
+      {
+        "char": "山",
+        "pinyin": "shān",
+        "word": "大山",
+        "wordPinyin": "dà shān",
+        "sentence": "一座大山。"
+      },
+      {
+        "char": "上",
+        "pinyin": "shàng",
+        "word": "山上",
+        "wordPinyin": "shān shàng",
+        "sentence": "山上有一个人。"
       }
     ]
   },
   {
     "id": 2,
-    "title": "第1课 · 雨天羊只…",
+    "title": "第启蒙册 · 第2课",
     "chars": [
       {
-        "char": "雨",
-        "pinyin": "yǔ",
-        "word": "下雨",
-        "wordPinyin": "xià yǔ",
-        "sentence": "下雨了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三只小羊上山。"
       },
       {
         "char": "天",
@@ -105,7 +98,7 @@
         "pinyin": "zhī",
         "word": "一只",
         "wordPinyin": "yī zhī",
-        "sentence": "三只小羊上山。"
+        "sentence": "山上有一只大山羊。"
       },
       {
         "char": "车",
@@ -133,7 +126,7 @@
         "pinyin": "mén",
         "word": "大门",
         "wordPinyin": "dà mén",
-        "sentence": "快开门。"
+        "sentence": "大门开了。"
       },
       {
         "char": "口",
@@ -153,14 +146,14 @@
   },
   {
     "id": 3,
-    "title": "第2课 · 有牛里在…",
+    "title": "第启蒙册 · 第3课",
     "chars": [
       {
-        "char": "有",
-        "pinyin": "yǒu",
-        "word": "没有",
-        "wordPinyin": "méi yǒu",
-        "sentence": "山上没有人。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "牛",
@@ -188,14 +181,7 @@
         "pinyin": "shuǐ",
         "word": "雨水",
         "wordPinyin": "yǔ shuǐ",
-        "sentence": "山上有一头水牛。"
-      },
-      {
-        "char": "风",
-        "pinyin": "fēng",
-        "word": "风车",
-        "wordPinyin": "fēng chē",
-        "sentence": "山上有个大风车。"
+        "sentence": "下雨了，地上有雨水。"
       },
       {
         "char": "中",
@@ -205,18 +191,25 @@
         "sentence": "两头牛中间有一只小羊。"
       },
       {
+        "char": "风",
+        "pinyin": "fēng",
+        "word": "风车",
+        "wordPinyin": "fēng chē",
+        "sentence": "山上有个大风车。"
+      },
+      {
         "char": "头",
         "pinyin": "tóu",
         "word": "头发",
         "wordPinyin": "tóu fa",
-        "sentence": "头发。"
+        "sentence": "老人有白头发。"
       },
       {
         "char": "田",
         "pinyin": "tián",
         "word": "农田",
         "wordPinyin": "nóng tián",
-        "sentence": "田里面有一头水牛。"
+        "sentence": "山上有一大片农田。"
       },
       {
         "char": "土",
@@ -229,14 +222,14 @@
   },
   {
     "id": 4,
-    "title": "第3课 · 日白女刀…",
+    "title": "第启蒙册 · 第4课",
     "chars": [
       {
-        "char": "日",
-        "pinyin": "rì",
-        "word": "日出",
-        "wordPinyin": "rì chū",
-        "sentence": "在山上看日出。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "白",
@@ -264,7 +257,7 @@
         "pinyin": "mǎ",
         "word": "小马",
         "wordPinyin": "xiǎo mǎ",
-        "sentence": "大王在马车上。"
+        "sentence": "山上有一匹小马。"
       },
       {
         "char": "手",
@@ -305,13 +298,13 @@
   },
   {
     "id": 5,
-    "title": "第4课 · 木鸟米云…",
+    "title": "第启蒙册 · 第5课",
     "chars": [
       {
-        "char": "木",
-        "pinyin": "mù",
-        "word": "木头",
-        "wordPinyin": "mù tóu",
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
         "sentence": "一二三，木头人。"
       },
       {
@@ -319,7 +312,7 @@
         "pinyin": "niǎo",
         "word": "小鸟",
         "wordPinyin": "xiǎo niǎo",
-        "sentence": "小鸟飞走了。"
+        "sentence": "树上有一只小鸟。"
       },
       {
         "char": "米",
@@ -375,20 +368,20 @@
         "pinyin": "chóng",
         "word": "虫子",
         "wordPinyin": "chóng zi",
-        "sentence": "虫子吃大米。"
+        "sentence": "小鸟吃虫子。"
       }
     ]
   },
   {
     "id": 6,
-    "title": "第5课 · 电石少问…",
+    "title": "第启蒙册 · 第6课",
     "chars": [
       {
-        "char": "电",
-        "pinyin": "diàn",
-        "word": "电视",
-        "wordPinyin": "diàn shì",
-        "sentence": "爸爸妈妈在看电视。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "石",
@@ -412,8 +405,8 @@
         "sentence": "小鸟在向我问好。"
       },
       {
-        "char": "好",
-        "pinyin": "hǎo",
+        "char": "了",
+        "pinyin": "lě",
         "word": "好了",
         "wordPinyin": "hǎo le",
         "sentence": "饭好了，快吃饭。"
@@ -457,14 +450,14 @@
   },
   {
     "id": 7,
-    "title": "第6课 · 早巴男坐…",
+    "title": "第启蒙册 · 第7课",
     "chars": [
       {
-        "char": "早",
-        "pinyin": "zǎo",
-        "word": "早上",
-        "wordPinyin": "zǎo shàng",
-        "sentence": "妈妈早上去上班了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "巴",
@@ -506,7 +499,7 @@
         "pinyin": "lì",
         "word": "力气",
         "wordPinyin": "lì qì",
-        "sentence": "男人力气大。"
+        "sentence": "爸爸力气很大。"
       },
       {
         "char": "不",
@@ -521,26 +514,19 @@
         "word": "干活",
         "wordPinyin": "gàn huó",
         "sentence": "一个人在田里干活。"
-      },
-      {
-        "char": "几",
-        "pinyin": "jǐ",
-        "word": "几只",
-        "wordPinyin": "jǐ zhī",
-        "sentence": "天上有几只小鸟。"
       }
     ]
   },
   {
     "id": 8,
-    "title": "第7课 · 打四果五…",
+    "title": "第启蒙册 · 第8课",
     "chars": [
       {
-        "char": "打",
-        "pinyin": "dǎ",
-        "word": "打针",
-        "wordPinyin": "dǎ zhēn",
-        "sentence": "我不怕打针。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "四",
@@ -550,11 +536,11 @@
         "sentence": "汽车有四个轮子。"
       },
       {
-        "char": "果",
-        "pinyin": "guǒ",
-        "word": "果子",
-        "wordPinyin": "guǒ",
-        "sentence": "树上有四个果子。"
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "比一比谁的手大?"
       },
       {
         "char": "五",
@@ -579,7 +565,7 @@
       },
       {
         "char": "的",
-        "pinyin": "de",
+        "pinyin": "dē",
         "word": "我的",
         "wordPinyin": "wǒ de",
         "sentence": "我有我的爸爸妈妈。"
@@ -592,31 +578,24 @@
         "sentence": "花儿开了，鸟儿来了。"
       },
       {
-        "char": "朵",
-        "pinyin": "duǒ",
+        "char": "果",
+        "pinyin": "guǒ zi",
         "word": "花朵",
         "wordPinyin": "duǒ huā duǒ",
-        "sentence": "树上开了白色的花朵。"
-      },
-      {
-        "char": "比",
-        "pinyin": "bǐ",
-        "word": "比一比",
-        "wordPinyin": "bǐ yī bǐ",
-        "sentence": "比一比谁的手大？"
+        "sentence": "树上有四个果子。"
       }
     ]
   },
   {
     "id": 9,
-    "title": "第8课 · 午面连元…",
+    "title": "第启蒙册 · 第9课",
     "chars": [
       {
-        "char": "午",
-        "pinyin": "wǔ",
-        "word": "中午",
-        "wordPinyin": "zhōng wǔ",
-        "sentence": "今天中午吃面条。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "面",
@@ -637,7 +616,7 @@
         "pinyin": "yuán",
         "word": "两元",
         "wordPinyin": "liǎng yuán",
-        "sentence": "我花了两元钱。"
+        "sentence": "我花了两元钱?"
       },
       {
         "char": "高",
@@ -673,26 +652,19 @@
         "word": "天平",
         "wordPinyin": "tiān píng",
         "sentence": "那里有一个天平。"
-      },
-      {
-        "char": "我",
-        "pinyin": "wǒ",
-        "word": "我们",
-        "wordPinyin": "wǒ men",
-        "sentence": "我们是一家人。"
       }
     ]
   },
   {
     "id": 10,
-    "title": "第9课 · 丁厂笑着…",
+    "title": "第启蒙册 · 第10课",
     "chars": [
       {
-        "char": "丁",
-        "pinyin": "dīng",
-        "word": "布丁",
-        "wordPinyin": "bù dīng",
-        "sentence": "这个布丁很好吃。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "厂",
@@ -710,7 +682,7 @@
       },
       {
         "char": "着",
-        "pinyin": "zhe",
+        "pinyin": "zhē",
         "word": "看着",
         "wordPinyin": "kàn zhe",
         "sentence": "羊妈妈看着小羊，开心地笑着。"
@@ -757,11 +729,11 @@
     "title": "第二册 · 第1课",
     "chars": [
       {
-        "char": "看",
-        "pinyin": "kàn",
-        "word": "看见",
-        "wordPinyin": "kàn jiàn",
-        "sentence": "我看见一只鸟在飞。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "会",
@@ -806,11 +778,25 @@
         "sentence": "我在画画。"
       },
       {
+        "char": "好",
+        "pinyin": "hǎo",
+        "word": "好吃",
+        "wordPinyin": "hǎo chī",
+        "sentence": "今天的饭很好吃。"
+      },
+      {
         "char": "爱",
         "pinyin": "ài",
         "word": "关爱",
         "wordPinyin": "guān ài",
         "sentence": "关爱他人，从身边的小事做起。"
+      },
+      {
+        "char": "开",
+        "pinyin": "kāi",
+        "word": "开心",
+        "wordPinyin": "kāi xīn",
+        "sentence": "下雨了，小草很开心。"
       }
     ]
   },
@@ -819,11 +805,18 @@
     "title": "第二册 · 第2课",
     "chars": [
       {
-        "char": "家",
-        "pinyin": "jiā",
-        "word": "回家",
-        "wordPinyin": "huí jiā",
-        "sentence": "宝宝回家了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我有一串白色的珠子。"
       },
       {
         "char": "串",
@@ -837,6 +830,34 @@
         "pinyin": "qiú",
         "word": "足球",
         "wordPinyin": "zú qiú",
+        "sentence": "每支足球队有十一名上场队员。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "每支足球队有十一名上场队员。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "每支足球队有十一名上场队员。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "每支足球队有十一名上场队员。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "每支足球队有十一名上场队员。"
       },
       {
@@ -860,11 +881,11 @@
     "title": "第二册 · 第3课",
     "chars": [
       {
-        "char": "圆",
-        "pinyin": "yuán",
-        "word": "圆形",
-        "wordPinyin": "yuán xíng",
-        "sentence": "蛋糕有圆形的，也有方形的。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "形",
@@ -936,11 +957,11 @@
     "title": "第二册 · 第4课",
     "chars": [
       {
-        "char": "弓",
-        "pinyin": "gōng",
-        "word": "弓箭",
-        "wordPinyin": "gōng jiàn",
-        "sentence": "他是一个弓箭手。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "买",
@@ -1012,11 +1033,11 @@
     "title": "第二册 · 第5课",
     "chars": [
       {
-        "char": "耳",
-        "pinyin": "ěr",
-        "word": "耳朵",
-        "wordPinyin": "ěr duo",
-        "sentence": "大象有两只大耳朵。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "红",
@@ -1088,11 +1109,11 @@
     "title": "第二册 · 第6课",
     "chars": [
       {
-        "char": "他",
-        "pinyin": "tā",
-        "word": "他们",
-        "wordPinyin": "tā men",
-        "sentence": "他们是一群帅气的小男孩。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "她",
@@ -1164,11 +1185,11 @@
     "title": "第二册 · 第7课",
     "chars": [
       {
-        "char": "光",
-        "pinyin": "guāng",
-        "word": "阳光",
-        "wordPinyin": "yáng guāng",
-        "sentence": "今天的阳光很好。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "星",
@@ -1240,11 +1261,11 @@
     "title": "第二册 · 第8课",
     "chars": [
       {
-        "char": "哭",
-        "pinyin": "kū",
-        "word": "大哭",
-        "wordPinyin": "dà kū",
-        "sentence": "有个小孩在哇哇大哭。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "牙",
@@ -1252,6 +1273,13 @@
         "word": "虫牙",
         "wordPinyin": "chóng yá",
         "sentence": "小宝宝有一颗虫牙。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "哎呀，一不小心，气球飞走了。"
       },
       {
         "char": "肚",
@@ -1302,6 +1330,13 @@
     "title": "第二册 · 第9课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "八",
         "pinyin": "bā",
         "word": "八爪鱼",
@@ -1316,11 +1351,32 @@
         "sentence": "我捡了一个贝壳。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "九月一日开学了。"
+      },
+      {
         "char": "九",
         "pinyin": "jiǔ",
         "word": "九月",
         "wordPinyin": "jiǔ yuè",
         "sentence": "九月一日开学了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "又一个春天来了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "又一个春天来了。"
       },
       {
         "char": "很",
@@ -1350,6 +1406,13 @@
     "title": "第二册 · 第10课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "园",
         "pinyin": "yuán",
         "word": "花园",
@@ -1369,6 +1432,20 @@
         "word": "海岛",
         "wordPinyin": "hǎi dǎo",
         "sentence": "那座海岛上生活着很多神奇的动物。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "树林里飞出一只小鸟。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "树林里飞出一只小鸟。"
       },
       {
         "char": "苗",
@@ -1405,11 +1482,18 @@
     "title": "第三册 · 第1课",
     "chars": [
       {
-        "char": "嘴",
-        "pinyin": "zuǐ",
-        "word": "嘴巴",
-        "wordPinyin": "zuǐ ba",
-        "sentence": "小鸟张大嘴巴想要吃食。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个长发女孩有一双美丽的大眼睛。"
       },
       {
         "char": "体",
@@ -1426,6 +1510,13 @@
         "sentence": "今天天气很好，没有风。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小猫温柔地趴在她的大腿上。"
+      },
+      {
         "char": "脚",
         "pinyin": "jiǎo",
         "word": "脚丫",
@@ -1438,6 +1529,20 @@
         "word": "大腿",
         "wordPinyin": "dà tuǐ",
         "sentence": "一只小猫温柔地趴在她的大腿上。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小鸟飞落在他的肩膀上。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小鸟飞落在他的肩膀上。"
       },
       {
         "char": "羽",
@@ -1453,11 +1558,11 @@
     "title": "第三册 · 第2课",
     "chars": [
       {
-        "char": "认",
-        "pinyin": "rèn",
-        "word": "认识",
-        "wordPinyin": "rèn shi",
-        "sentence": "你好，认识你很高兴。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "识",
@@ -1488,6 +1593,13 @@
         "sentence": "山谷里有很多不同颜色的蝴蝶。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我的眼前出现了一片紫色的花海。"
+      },
+      {
         "char": "蓝",
         "pinyin": "lán",
         "word": "蓝莓",
@@ -1515,11 +1627,11 @@
     "title": "第三册 · 第3课",
     "chars": [
       {
-        "char": "食",
-        "pinyin": "shí",
-        "word": "食物",
-        "wordPinyin": "shí wù",
-        "sentence": "几只蚂蚁正忙着往洞里搬运食物。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "物",
@@ -1543,6 +1655,13 @@
         "sentence": "老公公的八字胡怎么不见了？"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "全国各地的小吃我都想尝一尝。"
+      },
+      {
         "char": "闻",
         "pinyin": "wén",
         "word": "新闻",
@@ -1564,6 +1683,13 @@
         "sentence": "这条鱼的味道非常鲜美。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "生病真是一件非常痛苦的事。"
+      },
+      {
         "char": "甜",
         "pinyin": "tián",
         "word": "甜蜜",
@@ -1577,6 +1703,20 @@
     "title": "第三册 · 第4课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "跟我一起做这个动作。"
+      },
+      {
         "char": "跑",
         "pinyin": "pǎo",
         "word": "跑步",
@@ -1589,6 +1729,13 @@
         "word": "散步",
         "wordPinyin": "sàn bù",
         "sentence": "公园里经常有很多人在散步。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "跟我一起做这个动作。"
       },
       {
         "char": "踢",
@@ -1632,6 +1779,27 @@
     "title": "第三册 · 第5课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个人在吹嗽叭，声音真大。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个人在吹嗽叭，声音真大。"
+      },
+      {
         "char": "怎",
         "pinyin": "zěn",
         "word": "怎么办",
@@ -1653,11 +1821,25 @@
         "sentence": "春节时很多地方有舞狮表演。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个人在吹嗽叭，声音真大。"
+      },
+      {
         "char": "号",
         "pinyin": "hào",
         "word": "小号",
         "wordPinyin": "xiǎo hào",
         "sentence": "父亲以前是一名专业的小号手。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "几个孩子正坐在一起听故事。"
       }
     ]
   },
@@ -1666,11 +1848,25 @@
     "title": "第三册 · 第6课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "找",
         "pinyin": "zhǎo",
         "word": "找到",
         "wordPinyin": "zhǎo dào",
         "sentence": "小兔子找到了自己的家和妈妈。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一朵朵花儿就像孩子们欢乐的笑脸。"
       },
       {
         "char": "哈",
@@ -1708,6 +1904,13 @@
         "sentence": "这个小孩着急地想快点儿吃到蛋糕。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个人这几天一直很苦闷。"
+      },
+      {
         "char": "怕",
         "pinyin": "pà",
         "word": "害怕",
@@ -1721,11 +1924,11 @@
     "title": "第三册 · 第7课",
     "chars": [
       {
-        "char": "老",
-        "pinyin": "lǎo",
-        "word": "老人",
-        "wordPinyin": "lǎo rén",
-        "sentence": "他是一位年过半百的老人。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "师",
@@ -1740,6 +1943,20 @@
         "word": "室内",
         "wordPinyin": "shì nèi",
         "sentence": "净化器可以净化室内空气。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他是一位年过半百的老人。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "门口的桌子上放着一盆黄色的小花。"
       },
       {
         "char": "学",
@@ -1783,11 +2000,46 @@
     "title": "第三册 · 第8课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "那个小女孩子一下子举起了三个水杯。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "生日那天朋友送给我一条围巾。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "生日那天朋友送给我一条围巾。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "生日那天朋友送给我一条围巾。"
+      },
+      {
         "char": "操",
         "pinyin": "cāo",
         "word": "早操",
         "wordPinyin": "zǎo cāo",
         "sentence": "早晨，同学们在认真地做早操。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "那个小女孩子一下子举起了三个水杯。"
       },
       {
         "char": "拉",
@@ -1824,6 +2076,20 @@
     "title": "第三册 · 第9课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "天气太冷了，要多喝一点热水。"
+      },
+      {
         "char": "到",
         "pinyin": "dào",
         "word": "到达",
@@ -1857,6 +2123,20 @@
         "word": "热水",
         "wordPinyin": "rè shuǐ",
         "sentence": "天气太冷了，要多喝一点热水。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我一不小心把作业本弄湿了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我一不小心把作业本弄湿了。"
       }
     ]
   },
@@ -1865,17 +2145,24 @@
     "title": "第三册 · 第10课",
     "chars": [
       {
-        "char": "办",
-        "pinyin": "bàn",
-        "word": "办法",
-        "wordPinyin": "bàn fǎ",
-        "sentence": "小动物们都在想办法过河。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "渴",
         "pinyin": "kě",
         "word": "口渴",
         "wordPinyin": "kǒu kě",
+        "sentence": "一只乌鸦口渴了，正在找水喝。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "一只乌鸦口渴了，正在找水喝。"
       },
       {
@@ -1934,6 +2221,20 @@
     "title": "第四册 · 第1课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "桌子上有一个白色的小台灯。"
+      },
+      {
         "char": "被",
         "pinyin": "bèi",
         "word": "被子",
@@ -1955,11 +2256,25 @@
         "sentence": "打开门帘，让风尽情地吹进来吧。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "桌子上有一个白色的小台灯。"
+      },
+      {
         "char": "户",
         "pinyin": "hù",
         "word": "住户",
         "wordPinyin": "zhù hù",
         "sentence": "这座楼里有两百多个住户。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "桌子上有一个白色的小台灯。"
       },
       {
         "char": "视",
@@ -1975,10 +2290,24 @@
     "title": "第四册 · 第2课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "对",
         "pinyin": "duì",
         "word": "对准",
         "wordPinyin": "duì zhǔn",
+        "sentence": "他对准球门飞起一脚，球进了！"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "他对准球门飞起一脚，球进了！"
       },
       {
@@ -2016,11 +2345,11 @@
     "title": "第四册 · 第3课",
     "chars": [
       {
-        "char": "餐",
-        "pinyin": "cān",
-        "word": "午餐",
-        "wordPinyin": "wǔ cān",
-        "sentence": "早餐吃好，午餐吃饱，晚餐吃少。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "盆",
@@ -2028,6 +2357,20 @@
         "word": "盆子",
         "wordPinyin": "pán zi",
         "sentence": "盆子里放着两根黄瓜。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爸爸一会儿就把碗筷都洗完了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爸爸一会儿就把碗筷都洗完了。"
       },
       {
         "char": "碗",
@@ -2042,6 +2385,13 @@
         "word": "筷子",
         "wordPinyin": "kuài zi",
         "sentence": "有的外国人不会用筷子吃饭。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个杯子有一个可爱的盖子。"
       },
       {
         "char": "袋",
@@ -2071,11 +2421,25 @@
     "title": "第四册 · 第4课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "原",
         "pinyin": "yuán",
         "word": "原来",
         "wordPinyin": "yuán lái",
         "sentence": "这里是我原来住过的地方。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "她的脸红得好像一个大苹果。"
       },
       {
         "char": "笋",
@@ -2085,6 +2449,13 @@
         "sentence": "春雨过后，竹笋从地里冒出来了。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只可爱的小白兔正在吃萝卜。"
+      },
+      {
         "char": "卜",
         "pinyin": "bo",
         "word": "萝卜",
@@ -2092,11 +2463,25 @@
         "sentence": "萝卜有白色的，青色的，还有红色的。"
       },
       {
+        "char": "卜",
+        "pinyin": "bo",
+        "word": "萝卜",
+        "wordPinyin": "luó bo",
+        "sentence": "一只可爱的小白兔正在吃萝卜。"
+      },
+      {
         "char": "豆",
         "pinyin": "dòu",
         "word": "豆子",
         "wordPinyin": "dòu zi",
         "sentence": "小怪物吃了很多豆子。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只可爱的小白兔正在吃萝卜。"
       },
       {
         "char": "桃",
@@ -2112,11 +2497,11 @@
     "title": "第四册 · 第5课",
     "chars": [
       {
-        "char": "扫",
-        "pinyin": "sǎo",
-        "word": "扫地",
-        "wordPinyin": "sǎo dì",
-        "sentence": "在家里有时我会帮妈妈扫地。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "地",
@@ -2124,6 +2509,13 @@
         "word": "草地",
         "wordPinyin": "cǎo dì",
         "sentence": "孩子们正坐在草地上听故事。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "吃饭前一定要用清水洗手。"
       },
       {
         "char": "呢",
@@ -2159,6 +2551,13 @@
         "word": "衣服",
         "wordPinyin": "yī fú",
         "sentence": "今天很冷，出门前要多穿点衣服。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "金秋，果园里一片丰收的景象。"
       }
     ]
   },
@@ -2167,11 +2566,18 @@
     "title": "第四册 · 第6课",
     "chars": [
       {
-        "char": "还",
-        "pinyin": "hái",
-        "word": "还有",
-        "wordPinyin": "hái yǒu",
-        "sentence": "家里有牛奶，面包，还有牛肉干。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
       },
       {
         "char": "鞋",
@@ -2179,6 +2585,34 @@
         "word": "鞋子",
         "wordPinyin": "xié zi",
         "sentence": "主人给心爱的小狗买了双鞋子。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
       },
       {
         "char": "街",
@@ -2208,11 +2642,32 @@
     "title": "第四册 · 第7课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "美丽的新娘穿着一件洁白的婚纱。"
+      },
+      {
         "char": "针",
         "pinyin": "zhēn",
         "word": "针头",
         "wordPinyin": "zhēn tóu",
         "sentence": "针头很细很尖，小心不要被扎到了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "美丽的新娘穿着一件洁白的婚纱。"
       },
       {
         "char": "院",
@@ -2227,6 +2682,20 @@
         "word": "保护",
         "wordPinyin": "bǎo hù",
         "sentence": "每个人都要学会如何保护自己。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "美丽的新娘穿着一件洁白的婚纱。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "美丽的新娘穿着一件洁白的婚纱。"
       },
       {
         "char": "纱",
@@ -2249,11 +2718,32 @@
     "title": "第四册 · 第8课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小鸡正在吃地上的虫子。"
+      },
+      {
         "char": "鼠",
         "pinyin": "shǔ",
         "word": "老鼠",
         "wordPinyin": "lǎo shǔ",
         "sentence": "很多小朋友爱看米老鼠的动画片。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小鸡正在吃地上的虫子。"
       },
       {
         "char": "鸡",
@@ -2270,6 +2760,20 @@
         "sentence": "一只小野鸭游到了一片荷叶旁边。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "天一亮，农夫去田地里干农活了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "朋友家里有一只可爱的小猫。"
+      },
+      {
         "char": "猫",
         "pinyin": "māo",
         "word": "小猫",
@@ -2283,10 +2787,17 @@
     "title": "第四册 · 第9课",
     "chars": [
       {
-        "char": "汽",
-        "pinyin": "qì",
-        "word": "水汽",
-        "wordPinyin": "shuǐ qì",
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "天上下雨时，空气中会有一层水汽。"
       },
       {
@@ -2311,18 +2822,25 @@
         "sentence": "她双腿交叉坐在草地上。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爸爸送给我一个玩具装甲车。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爸爸送给我一个玩具装甲车。"
+      },
+      {
         "char": "机",
         "pinyin": "jī",
         "word": "机器",
         "wordPinyin": "jī qì",
         "sentence": "机器人可以做很多不同的工作。"
-      },
-      {
-        "char": "宙",
-        "pinyin": "zhòu",
-        "word": "宇宙",
-        "wordPinyin": "yǔ zhòu",
-        "sentence": "我常常想，宇宙中有没有外星人呢？"
       }
     ]
   },
@@ -2330,6 +2848,20 @@
     "id": 40,
     "title": "第四册 · 第10课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "当官一定要为民做主。"
+      },
       {
         "char": "军",
         "pinyin": "jūn",
@@ -2352,6 +2884,20 @@
         "sentence": "很多小孩子都梦想成为一名科学家。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一艘轮船航行在一望无际的大海上。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一艘轮船航行在一望无际的大海上。"
+      },
+      {
         "char": "员",
         "pinyin": "yuán",
         "word": "服务员",
@@ -2364,6 +2910,13 @@
         "word": "司机",
         "wordPinyin": "sī jī",
         "sentence": "透过车窗能看见司机坐在车里面。"
+      },
+      {
+        "char": "舞",
+        "pinyin": "wǔ",
+        "word": "舞蹈",
+        "wordPinyin": "wǔ dǎo",
+        "sentence": "大家在草原上伴着音乐欢快地舞蹈。"
       }
     ]
   },
@@ -2372,11 +2925,11 @@
     "title": "第五册 · 第1课",
     "chars": [
       {
-        "char": "客",
-        "pinyin": "kè",
-        "word": "客人",
-        "wordPinyin": "kè rén",
-        "sentence": "今天有个客人要来家里做客。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "壳",
@@ -2448,11 +3001,25 @@
     "title": "第五册 · 第2课",
     "chars": [
       {
-        "char": "遇",
-        "pinyin": "yù",
-        "word": "遇见",
-        "wordPinyin": "yù jiàn",
-        "sentence": "我在回家的路上遇见了老师。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
       },
       {
         "char": "乌",
@@ -2469,11 +3036,32 @@
         "sentence": "江河最后都流入了大海。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
         "char": "流",
         "pinyin": "liú",
         "word": "流水",
         "wordPinyin": "liú shuǐ",
         "sentence": "我听见山间有流水的声音。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
       },
       {
         "char": "潮",
@@ -2489,11 +3077,32 @@
     "title": "第五册 · 第3课",
     "chars": [
       {
-        "char": "底",
-        "pinyin": "dǐ",
-        "word": "底下",
-        "wordPinyin": "dǐ xià",
-        "sentence": "妈妈在窗户底下种了很多花。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小女孩的衣服上有一条飘带。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小女孩的衣服上有一条飘带。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小女孩的衣服上有一条飘带。"
       },
       {
         "char": "丑",
@@ -2508,6 +3117,20 @@
         "word": "斑纹",
         "wordPinyin": "bān wén",
         "sentence": "老虎的头上有王字形的斑纹。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小女孩的衣服上有一条飘带。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "国王给自己修建了一座华丽的宫殿。"
       },
       {
         "char": "美",
@@ -2530,11 +3153,11 @@
     "title": "第五册 · 第4课",
     "chars": [
       {
-        "char": "挖",
-        "pinyin": "wā",
-        "word": "挖土",
-        "wordPinyin": "wā tǔ",
-        "sentence": "施工现场好几台挖土机在同时工作。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "就",
@@ -2549,6 +3172,13 @@
         "word": "金币",
         "wordPinyin": "jīn bì",
         "sentence": "大王手里有两串闪闪的金币。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个小宝宝在高兴地玩沙子。"
       },
       {
         "char": "岩",
@@ -2579,6 +3209,13 @@
         "sentence": "大海上空有几只海鸥在飞。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "弟弟一口气喝光了瓶子里的水。"
+      },
+      {
         "char": "珠",
         "pinyin": "zhū",
         "word": "珠宝",
@@ -2591,6 +3228,20 @@
     "id": 45,
     "title": "第五册 · 第5课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小帆船在大海上行驶。"
+      },
       {
         "char": "最",
         "pinyin": "zuì",
@@ -2606,11 +3257,25 @@
         "sentence": "小树苗得到了充足的阳光。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他不小心把衣服划开了一个大口子。"
+      },
+      {
         "char": "钓",
         "pinyin": "diào",
         "word": "钓鱼",
         "wordPinyin": "diào yú",
         "sentence": "爷爷经常坐在小河边钓鱼。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小鱼一不小心落入了渔网中。"
       },
       {
         "char": "篮",
@@ -2626,11 +3291,25 @@
     "title": "第五册 · 第6课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "森",
         "pinyin": "sēn",
         "word": "森林",
         "wordPinyin": "sēn lín",
         "sentence": "森林里有很多大树和小动物。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这里的景色一年四季都在变化。四 季。"
       },
       {
         "char": "植",
@@ -2645,6 +3324,13 @@
         "word": "树木",
         "wordPinyin": "shù mù",
         "sentence": "园子里有很多花草树木。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这里的景色一年四季都在变化。四 季。"
       },
       {
         "char": "春",
@@ -2674,11 +3360,32 @@
     "title": "第五册 · 第7课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "猴",
         "pinyin": "hóu",
         "word": "猴子",
         "wordPinyin": "hóu zi",
         "sentence": "小猴子有一条长长的尾巴。"
+      },
+      {
+        "char": "出",
+        "pinyin": "chū",
+        "word": "出现",
+        "wordPinyin": "chū xiàn",
+        "sentence": "小王子出现在了小公主面前。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "林子里有一只活泼可爱的小鹿。"
       },
       {
         "char": "鹿",
@@ -2702,6 +3409,13 @@
         "sentence": "一头狮子突然从草丛中冲了出来。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一头狮子突然从草丛中冲了出来。"
+      },
+      {
         "char": "狸",
         "pinyin": "lí",
         "word": "河狸",
@@ -2715,11 +3429,32 @@
     "title": "第五册 · 第8课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "柳",
         "pinyin": "liǔ",
         "word": "柳树",
         "wordPinyin": "liǔ shù",
         "sentence": "公园里，柳树的枝条低垂在水面上。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小蜜蜂正在呼唤同伴一起去采蜜。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小蜜蜂正在呼唤同伴一起去采蜜。"
       },
       {
         "char": "芽",
@@ -2770,6 +3505,27 @@
     "title": "第五册 · 第9课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "春天来了，我们一起种树吧!"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "春天来了，我们一起种树吧!"
+      },
+      {
         "char": "再",
         "pinyin": "zài",
         "word": "再见",
@@ -2789,6 +3545,13 @@
         "word": "浇水",
         "wordPinyin": "jiāo shuǐ",
         "sentence": "别忘了每天给这几盆花儿浇起舞。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "春天来了，我们一起种树吧!"
       },
       {
         "char": "施",
@@ -2811,11 +3574,11 @@
     "title": "第五册 · 第10课",
     "chars": [
       {
-        "char": "荷",
-        "pinyin": "hé",
-        "word": "荷花",
-        "wordPinyin": "hé huā",
-        "sentence": "池里的荷花静静开放，满园清香。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "蝌",
@@ -2823,6 +3586,13 @@
         "word": "蝌蚪",
         "wordPinyin": "kē dǒu",
         "sentence": "小蝌蚪找到了青蛙妈妈。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他有时候一边听音乐一边写作业。"
       },
       {
         "char": "音",
@@ -2839,11 +3609,32 @@
         "sentence": "一群小蝌蚪在水中欢快地游着。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一群小蝌蚪在水中欢快地游着。"
+      },
+      {
         "char": "露",
         "pinyin": "lù",
         "word": "露珠",
         "wordPinyin": "lù zhū",
         "sentence": "清晨，马路边的小草上挂满了露珠。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只红蜻蜓落在了一棵青草上面。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只红蜻蜓落在了一棵青草上面。"
       }
     ]
   },
@@ -2852,11 +3643,39 @@
     "title": "第六册 · 第1课",
     "chars": [
       {
-        "char": "晨",
-        "pinyin": "chén",
-        "word": "早晨",
-        "wordPinyin": "zǎo chén",
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "早晨，要带着好心情开始新的一天。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "早晨，要带着好心情开始新的一天。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "傍晚，爷爷奶奶带我一起去看夕阳。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "傍晚，爷爷奶奶带我一起去看夕阳。"
       },
       {
         "char": "落",
@@ -2864,6 +3683,27 @@
         "word": "落叶",
         "wordPinyin": "luò yè",
         "sentence": "秋风吹过，地上的落叶飘了起来。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "傍晚，爷爷奶奶带我一起去看夕阳。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "雨后，天空出现了一道弯弯的彩虹。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "雨后，天空出现了一道弯弯的彩虹。"
       },
       {
         "char": "霞",
@@ -2879,6 +3719,20 @@
     "title": "第六册 · 第2课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "过马路时一定要注意安全。"
+      },
+      {
         "char": "娃",
         "pinyin": "wá",
         "word": "娃娃",
@@ -2886,11 +3740,25 @@
         "sentence": "我有一个泥娃娃，她从来不说话。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "六一儿童节是孩子们的节日。"
+      },
+      {
         "char": "节",
         "pinyin": "jié",
         "word": "节日",
         "wordPinyin": "jié rì",
         "sentence": "六一儿童节是孩子们的节日。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "下课铃声一响，他就冲出了教室。"
       },
       {
         "char": "纸",
@@ -2907,6 +3775,13 @@
         "sentence": "小女孩望着窗外的烟火非常开心。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "下课铃声一响，他就冲出了教室。"
+      },
+      {
         "char": "蛋",
         "pinyin": "dàn",
         "word": "鸡蛋",
@@ -2920,11 +3795,11 @@
     "title": "第六册 · 第3课",
     "chars": [
       {
-        "char": "滴",
-        "pinyin": "dī",
-        "word": "水滴",
-        "wordPinyin": "shuǐ dī",
-        "sentence": "每个人都像大海中的一颗水滴。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "泉",
@@ -2941,6 +3816,13 @@
         "sentence": "一位老神仙正在准备施展法术。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一条小溪从我家门前静静地流过。"
+      },
+      {
         "char": "溪",
         "pinyin": "xī",
         "word": "小溪",
@@ -2953,6 +3835,13 @@
         "word": "水洼",
         "wordPinyin": "shuǐ wā",
         "sentence": "大雨过后，地上积了很多小水洼。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "长江是中国第一长河。"
       },
       {
         "char": "河",
@@ -2975,11 +3864,11 @@
     "title": "第六册 · 第4课",
     "chars": [
       {
-        "char": "求",
-        "pinyin": "qiú",
-        "word": "求救",
-        "wordPinyin": "qiú jiù",
-        "sentence": "遇到坏人时要向周围的人求救。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "棵",
@@ -2989,6 +3878,34 @@
         "sentence": "前面有两棵树，其中一棵是果树。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "松树一年四季都是绿色的。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一棵大树有树根、树干、树枝和树叶。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一棵大树有树根、树干、树枝和树叶。"
+      },
+      {
+        "char": "树",
+        "pinyin": "shù",
+        "word": "树枝",
+        "wordPinyin": "shù zhī",
+        "sentence": "秋天，树上的果子把树枝压弯了。"
+      },
+      {
         "char": "枯",
         "pinyin": "kū",
         "word": "干枯",
@@ -2996,11 +3913,25 @@
         "sentence": "一棵千年古树干枯了，真可惜!"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只狼穿了一件羊皮大衣。"
+      },
+      {
         "char": "啄",
         "pinyin": "zhuó",
         "word": "啄木鸟",
         "wordPinyin": "zhuó mù niǎo",
         "sentence": "一只啄木鸟正在给大树捉虫子。"
+      },
+      {
+        "char": "乌",
+        "pinyin": "wū",
+        "word": "乌鸦",
+        "wordPinyin": "wū yā",
+        "sentence": "一群乌鸦成群结队地飞过树林。"
       }
     ]
   },
@@ -3009,11 +3940,11 @@
     "title": "第六册 · 第5课",
     "chars": [
       {
-        "char": "历",
-        "pinyin": "lì",
-        "word": "日历",
-        "wordPinyin": "rì lì",
-        "sentence": "他把这个月重要的事记在了日历上。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "期",
@@ -3051,6 +3982,13 @@
         "sentence": "新年到，穿新衣，小朋友们哈哈笑。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "她捡到一块手表，把它还给了主人。"
+      },
+      {
         "char": "表",
         "pinyin": "biǎo",
         "word": "手表",
@@ -3078,6 +4016,20 @@
     "title": "第六册 · 第6课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "宝宝一岁了，还不会说话。"
+      },
+      {
         "char": "说",
         "pinyin": "shuō",
         "word": "说话",
@@ -3090,6 +4042,13 @@
         "word": "说话",
         "wordPinyin": "shuō huà",
         "sentence": "在公共场合不要大声说话。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "宝宝一岁了，还不会说话。"
       },
       {
         "char": "叹",
@@ -3113,6 +4072,13 @@
         "sentence": "他困了，打了一个大大的哈欠。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他困了，打了一个大大的哈欠。"
+      },
+      {
         "char": "呼",
         "pinyin": "hū",
         "word": "呼唤",
@@ -3126,11 +4092,11 @@
     "title": "第六册 · 第7课",
     "chars": [
       {
-        "char": "坡",
-        "pinyin": "pō",
-        "word": "土坡",
-        "wordPinyin": "tǔ pō",
-        "sentence": "一只大灰狼正趴在土坡上等着小羊。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "注",
@@ -3140,11 +4106,46 @@
         "sentence": "用完水要注意及时关闭水龙头。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "希望幸运之神光顾世界上每一个人。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "希望幸运之神光顾世界上每一个人。"
+      },
+      {
         "char": "意",
         "pinyin": "yì",
         "word": "意思",
         "wordPinyin": "yì si",
         "sentence": "我不太明白这句话的意思。"
+      },
+      {
+        "char": "走",
+        "pinyin": "zǒu",
+        "word": "走路",
+        "wordPinyin": "zǒu lù",
+        "sentence": "公园很近，可以走路去。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一座大楼笔直地立在城市中心。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一座大楼笔直地立在城市中心。"
       },
       {
         "char": "道",
@@ -3166,6 +4167,20 @@
     "id": 58,
     "title": "第六册 · 第8课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个木头玩具是一只小羊的样子。"
+      },
       {
         "char": "前",
         "pinyin": "qián",
@@ -3195,6 +4210,20 @@
         "sentence": "小白兔把大灰狼关在了门外。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "有一天，我要去远方看看。"
+      },
+      {
+        "char": "走",
+        "pinyin": "zǒu",
+        "word": "走近",
+        "wordPinyin": "zǒu jìn",
+        "sentence": "有人走近时，小鸟就飞走了。"
+      },
+      {
         "char": "左",
         "pinyin": "zuǒ",
         "word": "左手",
@@ -3215,11 +4244,11 @@
     "title": "第六册 · 第9课",
     "chars": [
       {
-        "char": "蜘",
-        "pinyin": "zhī",
-        "word": "蜘蛛",
-        "wordPinyin": "zhī zhū",
-        "sentence": "一只蜘蛛在树上织了一张很大的网。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "蛛",
@@ -3236,11 +4265,25 @@
         "sentence": "看! 墙壁上趴着一只小壁虎!"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "看! 墙壁上趴着一只小壁虎!"
+      },
+      {
         "char": "蚊",
         "pinyin": "wén",
         "word": "蚊子",
         "wordPinyin": "wén zi",
         "sentence": "窗户没关好，屋里进了很多蚊子。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "那儿有一个很大的山洞。"
       },
       {
         "char": "丝",
@@ -3277,11 +4320,11 @@
     "title": "第六册 · 第10课",
     "chars": [
       {
-        "char": "队",
-        "pinyin": "duì",
-        "word": "站队",
-        "wordPinyin": "zhàn duì",
-        "sentence": "站队时大个子一般站在后面。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "进",
@@ -3303,6 +4346,13 @@
         "word": "座位",
         "wordPinyin": "zuò wèi",
         "sentence": "同学们都在自己的座位上坐好了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "墙边有一个沙发和几把扶手椅。"
       },
       {
         "char": "站",
@@ -3339,6 +4389,27 @@
     "title": "第七册 · 第1课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "北京是一座美丽的城市。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "公园南边有一个大广场。"
+      },
+      {
         "char": "为",
         "pinyin": "wèi",
         "word": "为了",
@@ -3374,6 +4445,13 @@
         "sentence": "大雪后的冬天美得像图画一样。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "大雪后的冬天美得像图画一样。"
+      },
+      {
         "char": "西",
         "pinyin": "xī",
         "word": "西边",
@@ -3387,11 +4465,60 @@
     "title": "第七册 · 第2课",
     "chars": [
       {
-        "char": "困",
-        "pinyin": "kùn",
-        "word": "困住",
-        "wordPinyin": "kùn zhù",
-        "sentence": "大雨困住了正要下班回家的人们。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "两只小猴子为了一根香蕉争吵起来。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "两只小猴子为了一根香蕉争吵起来。"
+      },
+      {
+        "char": "北",
+        "pinyin": "běi",
+        "word": "北门",
+        "wordPinyin": "běi mén",
+        "sentence": "我们明天早上在公园北门见面。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "快过年了，我和妈妈一起打扫卫生。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他们应该是在为六一儿童节做准备。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他们应该是在为六一儿童节做准备。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他们应该是在为六一儿童节做准备。"
       },
       {
         "char": "器",
@@ -3414,11 +4541,18 @@
     "title": "第七册 · 第3课",
     "chars": [
       {
-        "char": "因",
-        "pinyin": "yīn",
-        "word": "因为",
-        "wordPinyin": "yīn wèi",
-        "sentence": "他今天没有去学校，因为生病了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "国王身上有一块宝玉。"
       },
       {
         "char": "片",
@@ -3428,11 +4562,32 @@
         "sentence": "大家出去玩，拍了很多照片。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "国王身上有一块宝玉。"
+      },
+      {
         "char": "知",
         "pinyin": "zhī",
         "word": "知识",
         "wordPinyin": "zhī shí",
         "sentence": "看书可以让人们学会很多知识。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "国王身上有一块宝玉。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我们都有一个家，名字叫中国。"
       },
       {
         "char": "投",
@@ -3455,11 +4610,11 @@
     "title": "第七册 · 第4课",
     "chars": [
       {
-        "char": "作",
-        "pinyin": "zuò",
-        "word": "作业",
-        "wordPinyin": "zuò yè",
-        "sentence": "先写完作业，再出去玩。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "业",
@@ -3469,10 +4624,38 @@
         "sentence": "自己的作业要自已完成。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "上海有一座高塔，叫做东方明珠。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "上海有一座高塔，叫做东方明珠。"
+      },
+      {
         "char": "息",
         "pinyin": "xī",
         "word": "休息",
         "wordPinyin": "xiū xi",
+        "sentence": "爸爸妈妈工作了一天，好好休息吧。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爸爸妈妈工作了一天，好好休息吧。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "爸爸妈妈工作了一天，好好休息吧。"
       },
       {
@@ -3496,11 +4679,11 @@
     "title": "第七册 · 第5课",
     "chars": [
       {
-        "char": "未",
-        "pinyin": "wèi",
-        "word": "未来",
-        "wordPinyin": "wèi lái",
-        "sentence": "人人都想有一个美好的未来。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "万",
@@ -3517,11 +4700,32 @@
         "sentence": "刚才还风和日丽的，忽然下起雨来。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "万里长城有一万多里那么长。"
+      },
+      {
         "char": "千",
         "pinyin": "qiān",
         "word": "千斤",
         "wordPinyin": "qiān jīn",
         "sentence": "这个大力士能举起上千斤的东西。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我们一起用红线做个中国结。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我们一起用红线做个中国结。"
       },
       {
         "char": "错",
@@ -3551,11 +4755,11 @@
     "title": "第七册 · 第6课",
     "chars": [
       {
-        "char": "愿",
-        "pinyin": "yuàn",
-        "word": "许愿",
-        "wordPinyin": "xǔ yuàn",
-        "sentence": "小女孩正在对着天上的星星许愿。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "约",
@@ -3565,6 +4769,13 @@
         "sentence": "日常生活中，我们要注意节约水电。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "画家在画布上画了一条中国龙。"
+      },
+      {
         "char": "夜",
         "pinyin": "yè",
         "word": "深夜",
@@ -3572,11 +4783,25 @@
         "sentence": "深夜，爸爸还在台灯下工作。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "画家在画布上画了一条中国龙。"
+      },
+      {
         "char": "答",
         "pinyin": "dá",
         "word": "回答",
         "wordPinyin": "huí dá",
         "sentence": "谁来回答这个问题?"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "往前走，就能看到一个大大的广场。"
       },
       {
         "char": "尖",
@@ -3599,11 +4824,11 @@
     "title": "第七册 · 第7课",
     "chars": [
       {
-        "char": "坏",
-        "pinyin": "huài",
-        "word": "变坏",
-        "wordPinyin": "biàn huài",
-        "sentence": "水果放了几天没吃，就变坏了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "低",
@@ -3641,6 +4866,13 @@
         "sentence": "妈妈每天都把房间打扫得很干净。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他们因为一件小事又争论起来。"
+      },
+      {
         "char": "代",
         "pinyin": "dài",
         "word": "代替",
@@ -3654,11 +4886,11 @@
     "title": "第七册 · 第8课",
     "chars": [
       {
-        "char": "围",
-        "pinyin": "wéi",
-        "word": "包围",
-        "wordPinyin": "bāo wéi",
-        "sentence": "敌人已经被我军团团包围了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "吓",
@@ -3668,11 +4900,53 @@
         "sentence": "床底下跑出来一只老鼠，太吓人了!"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爸爸今天一大早就去机场接.人了。"
+      },
+      {
         "char": "接",
         "pinyin": "jiē",
         "word": "接人",
         "wordPinyin": "jiē rén",
         "sentence": "爸爸今天一大早就去机场接.人了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爸爸今天一大早就去机场接.人了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爸爸今天一大早就去机场接.人了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个箱子很重，我一个人拿不动。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个箱子很重，我一个人拿不动。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个箱子很重，我一个人拿不动。"
       },
       {
         "char": "丽",
@@ -3688,11 +4962,11 @@
     "title": "第七册 · 第9课",
     "chars": [
       {
-        "char": "准",
-        "pinyin": "zhǔn",
-        "word": "准备",
-        "wordPinyin": "zhǔn bèi",
-        "sentence": "她早就把过冬的衣物准备好了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "备",
@@ -3707,6 +4981,13 @@
         "word": "按钮",
         "wordPinyin": "àn niǔ",
         "sentence": "按一下那个按钮，门就开了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小朋友拿东西时一定 要小心。"
       },
       {
         "char": "参",
@@ -3737,6 +5018,13 @@
         "sentence": "小朋友也要学习一些灭火的方法。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只百灵鸟在树枝上鸣叫。"
+      },
+      {
         "char": "背",
         "pinyin": "bèi",
         "word": "后背",
@@ -3750,11 +5038,11 @@
     "title": "第七册 · 第10课",
     "chars": [
       {
-        "char": "报",
-        "pinyin": "bào",
-        "word": "报纸",
-        "wordPinyin": "bào zhǐ",
-        "sentence": "火车上有人在看报纸。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "秀",
@@ -3785,11 +5073,25 @@
         "sentence": "他走着走着，发现自己迷路了。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "体重就是一个人身体的重量。"
+      },
+      {
         "char": "陆",
         "pinyin": "lù",
         "word": "陆地",
         "wordPinyin": "lù dì",
         "sentence": "大象是目前陆地上最大的动物。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "那只气球一直上升到了高空中。"
       },
       {
         "char": "弯",
@@ -3812,11 +5114,67 @@
     "title": "第八册 · 第1课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爷爷常常给我讲一些历史故事。"
+      },
+      {
         "char": "史",
         "pinyin": "shǐ",
         "word": "历史",
         "wordPinyin": "lì shǐ",
         "sentence": "爷爷常常给我讲一些历史故事。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "中国人口众多，是一个人口大国。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "李白是一个古代的诗人。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "大海边有一座非常古老的房屋。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "屋子里一位胖胖的官员正在睡觉。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "屋子里一位胖胖的官员正在睡觉。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "屋子里一位胖胖的官员正在睡觉。"
       }
     ]
   },
@@ -3824,6 +5182,13 @@
     "id": 72,
     "title": "第八册 · 第2课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
       {
         "char": "主",
         "pinyin": "zhǔ",
@@ -3853,6 +5218,27 @@
         "sentence": "农夫干了一会儿活就出汗了。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "农夫干了一会儿活就出汗了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "那座老房子的大门上有一个铜环。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "那座老房子的大门上有一个铜环。"
+      },
+      {
         "char": "诗",
         "pinyin": "shī",
         "word": "诗人",
@@ -3873,11 +5259,18 @@
     "title": "第八册 · 第3课",
     "chars": [
       {
-        "char": "捉",
-        "pinyin": "zhuō",
-        "word": "捉鱼",
-        "wordPinyin": "zhuō yú",
-        "sentence": "小河里有很多鱼，小猫好想去捉鱼。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "公主有一匹可爱的小马。"
       },
       {
         "char": "捕",
@@ -3901,11 +5294,25 @@
         "sentence": "坐车时要系好安全带。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "公主有一匹可爱的小马。"
+      },
+      {
         "char": "烧",
         "pinyin": "shāo",
         "word": "烧烤",
         "wordPinyin": "shāo kǎo",
         "sentence": "小伙伴们都来参加烧烤晚会了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "公主有一匹可爱的小马。"
       },
       {
         "char": "匹",
@@ -3928,6 +5335,20 @@
     "title": "第八册 · 第4课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "风一吹，风车就转动起来。"
+      },
+      {
         "char": "雁",
         "pinyin": "yàn",
         "word": "大雁",
@@ -3942,11 +5363,39 @@
         "sentence": "河边有许多五颜六色的小石子。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "天空中，一群大雁排成人字形飞过。"
+      },
+      {
         "char": "苏",
         "pinyin": "sū",
         "word": "复苏",
         "wordPinyin": "fù sū",
         "sentence": "春天是万物复苏的季节。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "大王望着夜空，看见了一弯新月。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "大王望着夜空，看见了一弯新月。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "大王望着夜空，看见了一弯新月。"
       }
     ]
   },
@@ -3955,6 +5404,13 @@
     "title": "第八册 · 第5课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "实",
         "pinyin": "shí",
         "word": "实在",
@@ -3962,11 +5418,25 @@
         "sentence": "这个电影实在太好看了!"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "她的家乡在一个安静的小山村里。"
+      },
+      {
         "char": "初",
         "pinyin": "chū",
         "word": "初步",
         "wordPinyin": "chū bù",
         "sentence": "对这件事情你有什么初步的想法?"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "不要把玩具和书本堆放在一起。"
       },
       {
         "char": "雪",
@@ -4010,11 +5480,11 @@
     "title": "第八册 · 第6课",
     "chars": [
       {
-        "char": "村",
-        "pinyin": "cūn",
-        "word": "村口",
-        "wordPinyin": "cūn kǒu",
-        "sentence": "村口那棵大树比爷爷年岁还大。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "稻",
@@ -4036,6 +5506,20 @@
         "word": "压力",
         "wordPinyin": "yā lì",
         "sentence": "爸爸妈妈从来不给我太多压力。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
       },
       {
         "char": "喜",
@@ -4072,6 +5556,83 @@
     "title": "第八册 · 第7课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "稻",
+        "pinyin": "dào",
+        "word": "稻田",
+        "wordPinyin": "dào tián",
+        "sentence": "到了丰收的季节，稻田里一片金黄。"
+      },
+      {
+        "char": "野",
+        "pinyin": "yě",
+        "word": "野花",
+        "wordPinyin": "yě huā",
+        "sentence": "乡间的小路上开满了各色的野花。"
+      },
+      {
+        "char": "压",
+        "pinyin": "yā",
+        "word": "压力",
+        "wordPinyin": "yā lì",
+        "sentence": "爸爸妈妈从来不给我太多压力。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "喜",
+        "pinyin": "xǐ",
+        "word": "欢喜",
+        "wordPinyin": "huān xǐ",
+        "sentence": "听到老师的赞扬，他满心欢喜。"
+      },
+      {
+        "char": "贴",
+        "pinyin": "tiē",
+        "word": "贴画",
+        "wordPinyin": "tiē huà",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "梢",
+        "pinyin": "shāo",
+        "word": "树梢",
+        "wordPinyin": "shù shāo",
+        "sentence": "早上，小鸟在树梢欢快地歌唱。"
+      },
+      {
+        "char": "岁",
+        "pinyin": "suì",
+        "word": "年岁",
+        "wordPinyin": "nián suì",
+        "sentence": "奶奶年岁大了，走路也慢了。"
+      },
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "啦",
         "pinyin": "lā",
         "word": "啦啦队",
@@ -4079,10 +5640,24 @@
         "sentence": "啦啦队队员手拉手唱着歌。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "弟弟得了第一名，开心地笑了。"
+      },
+      {
         "char": "第",
         "pinyin": "dì",
         "word": "第一",
         "wordPinyin": "dì yī",
+        "sentence": "弟弟得了第一名，开心地笑了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "弟弟得了第一名，开心地笑了。"
       },
       {
@@ -4127,11 +5702,81 @@
     "title": "第八册 · 第8课",
     "chars": [
       {
-        "char": "仔",
-        "pinyin": "zǐ",
-        "word": "仔细",
-        "wordPinyin": "zǐ xì",
-        "sentence": "这个医生给病人看病时很仔细。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "稻",
+        "pinyin": "dào",
+        "word": "稻田",
+        "wordPinyin": "dào tián",
+        "sentence": "到了丰收的季节，稻田里一片金黄。"
+      },
+      {
+        "char": "野",
+        "pinyin": "yě",
+        "word": "野花",
+        "wordPinyin": "yě huā",
+        "sentence": "乡间的小路上开满了各色的野花。"
+      },
+      {
+        "char": "压",
+        "pinyin": "yā",
+        "word": "压力",
+        "wordPinyin": "yā lì",
+        "sentence": "爸爸妈妈从来不给我太多压力。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "喜",
+        "pinyin": "xǐ",
+        "word": "欢喜",
+        "wordPinyin": "huān xǐ",
+        "sentence": "听到老师的赞扬，他满心欢喜。"
+      },
+      {
+        "char": "贴",
+        "pinyin": "tiē",
+        "word": "贴画",
+        "wordPinyin": "tiē huà",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "梢",
+        "pinyin": "shāo",
+        "word": "树梢",
+        "wordPinyin": "shù shāo",
+        "sentence": "早上，小鸟在树梢欢快地歌唱。"
+      },
+      {
+        "char": "岁",
+        "pinyin": "suì",
+        "word": "年岁",
+        "wordPinyin": "nián suì",
+        "sentence": "奶奶年岁大了，走路也慢了。"
+      },
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "细",
@@ -4148,11 +5793,39 @@
         "sentence": "工作人员及时赶到了事故现场。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这两支毛笔长短一样，粗细不同。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "方桌旁边立着一把椅子。"
+      },
+      {
         "char": "掉",
         "pinyin": "diào",
         "word": "拿掉",
         "wordPinyin": "ná diào",
         "sentence": "我帮爸爸拿掉了落在他头上的树叶。"
+      },
+      {
+        "char": "毛",
+        "pinyin": "máo",
+        "word": "毛笔",
+        "wordPinyin": "máo bǐ",
+        "sentence": "这支毛笔的笔头是用山羊毛做的。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "方桌旁边立着一把椅子。"
       },
       {
         "char": "束",
@@ -4175,11 +5848,81 @@
     "title": "第八册 · 第9课",
     "chars": [
       {
-        "char": "舰",
-        "pinyin": "jiàn",
-        "word": "军舰",
-        "wordPinyin": "jūn jiàn",
-        "sentence": "军舰正迎着大海的风浪前进。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "稻",
+        "pinyin": "dào",
+        "word": "稻田",
+        "wordPinyin": "dào tián",
+        "sentence": "到了丰收的季节，稻田里一片金黄。"
+      },
+      {
+        "char": "野",
+        "pinyin": "yě",
+        "word": "野花",
+        "wordPinyin": "yě huā",
+        "sentence": "乡间的小路上开满了各色的野花。"
+      },
+      {
+        "char": "压",
+        "pinyin": "yā",
+        "word": "压力",
+        "wordPinyin": "yā lì",
+        "sentence": "爸爸妈妈从来不给我太多压力。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "喜",
+        "pinyin": "xǐ",
+        "word": "欢喜",
+        "wordPinyin": "huān xǐ",
+        "sentence": "听到老师的赞扬，他满心欢喜。"
+      },
+      {
+        "char": "贴",
+        "pinyin": "tiē",
+        "word": "贴画",
+        "wordPinyin": "tiē huà",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "梢",
+        "pinyin": "shāo",
+        "word": "树梢",
+        "wordPinyin": "shù shāo",
+        "sentence": "早上，小鸟在树梢欢快地歌唱。"
+      },
+      {
+        "char": "岁",
+        "pinyin": "suì",
+        "word": "年岁",
+        "wordPinyin": "nián suì",
+        "sentence": "奶奶年岁大了，走路也慢了。"
+      },
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "招",
@@ -4187,6 +5930,13 @@
         "word": "招待",
         "wordPinyin": "zhāo dài",
         "sentence": "客人来到家里，我们要好好招待。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我用这个手机，你用另一个吧!"
       },
       {
         "char": "捡",
@@ -4203,6 +5953,13 @@
         "sentence": "河岸边是一片绿绿的草地。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "没吃完的肉一定要冷冻起来。"
+      },
+      {
         "char": "沉",
         "pinyin": "chén",
         "word": "沉船",
@@ -4214,6 +5971,13 @@
         "pinyin": "dǎo",
         "word": "倒下",
         "wordPinyin": "dǎo xià",
+        "sentence": "爸爸忙了一天，倒下头就睡了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "爸爸忙了一天，倒下头就睡了。"
       },
       {
@@ -4230,10 +5994,87 @@
     "title": "第八册 · 第10课",
     "chars": [
       {
-        "char": "即",
-        "pinyin": "jí",
-        "word": "立即",
-        "wordPinyin": "lì jí",
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "稻",
+        "pinyin": "dào",
+        "word": "稻田",
+        "wordPinyin": "dào tián",
+        "sentence": "到了丰收的季节，稻田里一片金黄。"
+      },
+      {
+        "char": "野",
+        "pinyin": "yě",
+        "word": "野花",
+        "wordPinyin": "yě huā",
+        "sentence": "乡间的小路上开满了各色的野花。"
+      },
+      {
+        "char": "压",
+        "pinyin": "yā",
+        "word": "压力",
+        "wordPinyin": "yā lì",
+        "sentence": "爸爸妈妈从来不给我太多压力。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "喜",
+        "pinyin": "xǐ",
+        "word": "欢喜",
+        "wordPinyin": "huān xǐ",
+        "sentence": "听到老师的赞扬，他满心欢喜。"
+      },
+      {
+        "char": "贴",
+        "pinyin": "tiē",
+        "word": "贴画",
+        "wordPinyin": "tiē huà",
+        "sentence": "手工课上，小朋友做了一个贴画。"
+      },
+      {
+        "char": "梢",
+        "pinyin": "shāo",
+        "word": "树梢",
+        "wordPinyin": "shù shāo",
+        "sentence": "早上，小鸟在树梢欢快地歌唱。"
+      },
+      {
+        "char": "岁",
+        "pinyin": "suì",
+        "word": "年岁",
+        "wordPinyin": "nián suì",
+        "sentence": "奶奶年岁大了，走路也慢了。"
+      },
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "将军一下令，士兵们立即发起了进攻。"
       },
       {
@@ -4299,6 +6140,13 @@
     "title": "第九册 · 第1课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "本",
         "pinyin": "běn",
         "word": "书本",
@@ -4327,11 +6175,32 @@
         "sentence": "南方的冬天偶尔会下雪。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我刚才给妈妈打了一个电话。"
+      },
+      {
         "char": "浮",
         "pinyin": "fú",
         "word": "漂浮",
         "wordPinyin": "piāo fú",
         "sentence": "江面上漂浮着片片刚落下的杏花。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我刚才给妈妈打了一个电话。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我刚才给妈妈打了一个电话。"
       }
     ]
   },
@@ -4339,6 +6208,34 @@
     "id": 82,
     "title": "第九册 · 第2课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "天上的云朵好像一团团棉花。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "天上的云朵好像一团团棉花。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "天上的云朵好像一团团棉花。"
+      },
       {
         "char": "失",
         "pinyin": "shī",
@@ -4388,6 +6285,20 @@
     "title": "第九册 · 第3课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "那个人正在一尊佛像面前烧香。"
+      },
+      {
         "char": "脑",
         "pinyin": "nǎo",
         "word": "大脑",
@@ -4416,6 +6327,20 @@
         "sentence": "小朋友们从小就要学会分辨是非。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我和我的好朋友在一个班级。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我和我的好朋友在一个班级。"
+      },
+      {
         "char": "介",
         "pinyin": "jiè",
         "word": "介绍",
@@ -4436,6 +6361,20 @@
     "title": "第九册 · 第4课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个小朋友头上点了个小红点。"
+      },
+      {
         "char": "梳",
         "pinyin": "shū",
         "word": "梳头",
@@ -4443,11 +6382,39 @@
         "sentence": "妈妈正在为女儿梳头呢。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个小朋友头上点了个小红点。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个小朋友头上点了个小红点。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个小朋友头上点了个小红点。"
+      },
+      {
         "char": "无",
         "pinyin": "wú",
         "word": "无边",
         "wordPinyin": "wú biān",
         "sentence": "蓝蓝的天空无边无际。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个小朋友头上点了个小红点。"
       },
       {
         "char": "居",
@@ -4470,11 +6437,11 @@
     "title": "第九册 · 第5课",
     "chars": [
       {
-        "char": "伙",
-        "pinyin": "huǒ",
-        "word": "伙伴",
-        "wordPinyin": "huǒ bàn",
-        "sentence": "小伙伴们围着火堆，开心得玩。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "伴",
@@ -4482,6 +6449,13 @@
         "word": "伙伴",
         "wordPinyin": "huǒ bàn",
         "sentence": "我喜欢跟小伙伴们结伴出去又唱又跳。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小朋友们正坐成一排做游戏。"
       },
       {
         "char": "世",
@@ -4512,6 +6486,20 @@
         "sentence": "主人给小狗搭建了一个小屋子。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "主人给小狗搭建了一个小屋子。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "主人给小狗搭建了一个小屋子。"
+      },
+      {
         "char": "母",
         "pinyin": "mǔ",
         "word": "母牛",
@@ -4524,6 +6512,13 @@
     "id": 86,
     "title": "第九册 · 第6课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
       {
         "char": "肉",
         "pinyin": "ròu",
@@ -4594,10 +6589,24 @@
     "title": "第九册 · 第7课",
     "chars": [
       {
-        "char": "趣",
-        "pinyin": "qù",
-        "word": "有趣",
-        "wordPinyin": "yǒu qù",
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "动画片很有趣，我想多看一会儿。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "动画片很有趣，我想多看一会儿。"
       },
       {
@@ -4606,6 +6615,13 @@
         "word": "必须",
         "wordPinyin": "bì xū",
         "sentence": "重要的事情必须记在心里。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只毛毛虫大约有一寸长。"
       },
       {
         "char": "寸",
@@ -4620,6 +6636,13 @@
         "word": "练习",
         "wordPinyin": "liàn xí",
         "sentence": "他游泳游得不好，正在努力练习。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只毛毛虫大约有一寸长。"
       },
       {
         "char": "记",
@@ -4641,6 +6664,27 @@
     "id": 88,
     "title": "第九册 · 第8课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "读书是最让我快乐的一件事。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "读书是最让我快乐的一件事。"
+      },
       {
         "char": "惜",
         "pinyin": "xī",
@@ -4690,11 +6734,25 @@
     "title": "第九册 · 第9课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "界",
         "pinyin": "jiè",
         "word": "分界",
         "wordPinyin": "fēn jiè",
         "sentence": "两个人因为田地的分界线吵了起来。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "六一儿童节是全国儿童的节日。"
       },
       {
         "char": "双",
@@ -4725,6 +6783,20 @@
         "sentence": "他读书时常常会做读书笔记。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一道闪电后，接着是轰隆隆的雷声。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一道闪电后，接着是轰隆隆的雷声。"
+      },
+      {
         "char": "复",
         "pinyin": "fù",
         "word": "复习",
@@ -4737,6 +6809,13 @@
     "id": 90,
     "title": "第九册 · 第10课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
       {
         "char": "泼",
         "pinyin": "pō",
@@ -4752,11 +6831,39 @@
         "sentence": "把洗好的衣服展开晒，这样干得快。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他实在太困了，一躺下就睡了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他实在太困了，一躺下就睡了。"
+      },
+      {
         "char": "柔",
         "pinyin": "róu",
         "word": "柔软",
         "wordPinyin": "róu ruǎn",
         "sentence": "风儿吹着她柔软的秀发，真美!"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他实在太困了，一躺下就睡了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他实在太困了，一躺下就睡了。"
       },
       {
         "char": "虚",
@@ -4779,11 +6886,11 @@
     "title": "第十册 · 第1课",
     "chars": [
       {
-        "char": "速",
-        "pinyin": "sù",
-        "word": "速度",
-        "wordPinyin": "sù dù",
-        "sentence": "我想以最快的速度把花送给妈妈。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "度",
@@ -4791,6 +6898,13 @@
         "word": "温度",
         "wordPinyin": "wēn dù",
         "sentence": "屋子里温度太低了，打开电暖气吧!"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "蚜虫是一种会破坏植物的害虫。"
       },
       {
         "char": "铅",
@@ -4814,6 +6928,13 @@
         "sentence": "亿万观众都在关注世界杯足球比赛。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "山顶突然落下一块巨大的石头。"
+      },
+      {
         "char": "巨",
         "pinyin": "jù",
         "word": "巨大",
@@ -4834,11 +6955,11 @@
     "title": "第十册 · 第2课",
     "chars": [
       {
-        "char": "驶",
-        "pinyin": "shǐ",
-        "word": "驾驶",
-        "wordPinyin": "jià shǐ",
-        "sentence": "遇到雨雪天气要小心驾驶。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "绝",
@@ -4883,6 +7004,13 @@
         "sentence": "吾就是我，吾辈就是我们的同龄人。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他对祖国的一片忠心得到了回报。"
+      },
+      {
         "char": "环",
         "pinyin": "huán",
         "word": "耳环",
@@ -4903,11 +7031,11 @@
     "title": "第十册 · 第3课",
     "chars": [
       {
-        "char": "敌",
-        "pinyin": "dí",
-        "word": "敌人",
-        "wordPinyin": "dí rén",
-        "sentence": "战士们把敌人打得落花流水。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "参赛的队员接二连三地冲过了终点。"
       },
       {
         "char": "寻",
@@ -4915,6 +7043,13 @@
         "word": "寻找",
         "wordPinyin": "xún zhǎo",
         "sentence": "为了治好病，他们四处寻找名医。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "终于干完活了，可以休息一下啦!"
       },
       {
         "char": "禅",
@@ -4936,6 +7071,27 @@
         "word": "斗志",
         "wordPinyin": "dòu zhì",
         "sentence": "雄壮的歌声激起了战士们的斗志。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "终于干完活了，可以休息一下啦!"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "终于干完活了，可以休息一下啦!"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "终于干完活了，可以休息一下啦!"
       }
     ]
   },
@@ -4943,6 +7099,20 @@
     "id": 94,
     "title": "第十册 · 第4课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我现在饿得能一口吞下一头牛。"
+      },
       {
         "char": "吞",
         "pinyin": "tūn",
@@ -4958,11 +7128,39 @@
         "sentence": "爷爷的胡子不但很多，而且很长。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "纺织是一门工艺，也是一门艺术。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "纺织是一门工艺，也是一门艺术。"
+      },
+      {
         "char": "披",
         "pinyin": "pī",
         "word": "披着",
         "wordPinyin": "pī zhe",
         "sentence": "坏人装好人，就像披着羊皮的狼。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "跳动的小火苗好像一个舞动的精灵。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "跳动的小火苗好像一个舞动的精灵。"
       }
     ]
   },
@@ -4971,11 +7169,18 @@
     "title": "第十册 · 第5课",
     "chars": [
       {
-        "char": "际",
-        "pinyin": "jì",
-        "word": "边际",
-        "wordPinyin": "biān jì",
-        "sentence": "马儿在无边无际的草原上奔跑。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个院子本来是古代的一处官府。"
       },
       {
         "char": "之",
@@ -4992,11 +7197,39 @@
         "sentence": "运动会上，运动员列队走过主席台。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个院子本来是古代的一处官府。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个院子本来是古代的一处官府。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个院子本来是古代的一处官府。"
+      },
+      {
         "char": "莲",
         "pinyin": "lián",
         "word": "莲花",
         "wordPinyin": "lián huā",
         "sentence": "细雨过后，池里的莲花格外美丽。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个院子本来是古代的一处官府。"
       },
       {
         "char": "级",
@@ -5011,6 +7244,34 @@
     "id": 96,
     "title": "第十册 · 第6课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小狗突然从山洞中跑了出来。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小狗突然从山洞中跑了出来。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只小狗突然从山洞中跑了出来。"
+      },
       {
         "char": "突",
         "pinyin": "tū",
@@ -5053,11 +7314,25 @@
     "title": "第十册 · 第7课",
     "chars": [
       {
-        "char": "漂",
-        "pinyin": "piāo",
-        "word": "漂浮",
-        "wordPinyin": "piāo fú",
-        "sentence": "一叶小舟静静地漂浮在水面上。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一艘小白船静静地停泊在湖边。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一艘小白船静静地停泊在湖边。"
       },
       {
         "char": "漫",
@@ -5065,6 +7340,13 @@
         "word": "漫出",
         "wordPinyin": "màn chū",
         "sentence": "盆子里的水太满了，小心漫出来。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爷爷的假牙看起来跟真的一样。"
       },
       {
         "char": "糟",
@@ -5079,6 +7361,13 @@
         "word": "假牙",
         "wordPinyin": "jiǎ yá",
         "sentence": "爷爷的假牙看起来跟真的一样。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爷爷的假牙看起来跟真的一样。"
       }
     ]
   },
@@ -5087,11 +7376,25 @@
     "title": "第十册 · 第8课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "饱",
         "pinyin": "bǎo",
         "word": "吃饱",
         "wordPinyin": "chī bǎo",
         "sentence": "小懒猫吃饱喝足后，倒头就睡了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "她每天被关在屋里，好像坐牢一样。"
       },
       {
         "char": "牢",
@@ -5101,18 +7404,25 @@
         "sentence": "她每天被关在屋里，好像坐牢一样。"
       },
       {
-        "char": "饥",
-        "pinyin": "jī",
-        "word": "饥饿",
-        "wordPinyin": "jī è",
-        "sentence": "一只饥饿的老虎正在寻找食物。"
-      },
-      {
         "char": "族",
         "pinyin": "zú",
         "word": "民族",
         "wordPinyin": "mín zú",
         "sentence": "中国一共有五十六个民族。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "中国一共有五十六个民族。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "那座山上有一个装满宝贝的密室。"
       },
       {
         "char": "密",
@@ -5135,11 +7445,25 @@
     "title": "第十册 · 第9课",
     "chars": [
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "这个会议室可以容纳一百多人。"
+      },
+      {
         "char": "哨",
         "pinyin": "shào",
         "word": "口哨",
         "wordPinyin": "kǒu shào",
         "sentence": "他得意洋洋地吹着口哨回家了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "所有的生命有一天都要面对死亡。"
       },
       {
         "char": "特",
@@ -5149,11 +7473,32 @@
         "sentence": "我为她准备了一份特别的礼物。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "前面有三座楼，其中一座是商场。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "前面有三座楼，其中一座是商场。"
+      },
+      {
         "char": "弹",
         "pinyin": "tán",
         "word": "弹力",
         "wordPinyin": "tán lì",
         "sentence": "这张弓的弹力很大，要小心。"
+      },
+      {
+        "char": "打",
+        "pinyin": "dǎ",
+        "word": "打扮",
+        "wordPinyin": "dǎ bàn",
+        "sentence": "舞会上每个人都打扮得很漂亮。"
       }
     ]
   },
@@ -5161,6 +7506,13 @@
     "id": 100,
     "title": "第十册 · 第10课",
     "chars": [
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "花朵的芬芳引来一群飞舞的蝴蝶。"
+      },
       {
         "char": "栽",
         "pinyin": "zāi",
@@ -5183,6 +7535,20 @@
         "sentence": "她刚大病了一场，身体还很虚弱。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "她刚大病了一场，身体还很虚弱。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我们今夜一定要赶到前方阵地。"
+      },
+      {
         "char": "阵",
         "pinyin": "zhèn",
         "word": "阵地",
@@ -5195,6 +7561,34 @@
     "id": 101,
     "title": "第十一册 · 第1课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "写",
+        "pinyin": "xiě",
+        "word": "写字",
+        "wordPinyin": "xiě zì",
+        "sentence": "一个小学生正在认真地练习写字。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "院子里有一口水井。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "秋天来了，山上的枫叶红成一片。"
+      },
       {
         "char": "柏",
         "pinyin": "bǎi",
@@ -5236,6 +7630,13 @@
     "id": 102,
     "title": "第十一册 · 第2课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
       {
         "char": "刨",
         "pinyin": "páo",
@@ -5284,6 +7685,13 @@
         "word": "迈步",
         "wordPinyin": "mài bù",
         "sentence": "无论遇到什么困难，都要迈步向前。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "每个人都应该有一颗感恩的心。"
       }
     ]
   },
@@ -5292,11 +7700,11 @@
     "title": "第十一册 · 第3课",
     "chars": [
       {
-        "char": "计",
-        "pinyin": "jì",
-        "word": "计算",
-        "wordPinyin": "jì suàn",
-        "sentence": "数学老师给大家出了一道计算题。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "需",
@@ -5348,6 +7756,13 @@
         "sentence": "妈妈轻声唱着摇篮曲哄小孩睡觉。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他大概太累了，睡了一天一夜。"
+      },
+      {
         "char": "粒",
         "pinyin": "lì",
         "word": "一粒米",
@@ -5361,6 +7776,20 @@
     "title": "第十一册 · 第4课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "村民要在路边建造一座五层小楼。"
+      },
+      {
         "char": "建",
         "pinyin": "jiàn",
         "word": "建造",
@@ -5368,10 +7797,31 @@
         "sentence": "村民要在路边建造一座五层小楼。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "村民要在路边建造一座五层小楼。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "队长向大家宣读了下一步的安排。"
+      },
+      {
         "char": "宣",
         "pinyin": "xuān",
         "word": "宣读",
         "wordPinyin": "xuān dú",
+        "sentence": "队长向大家宣读了下一步的安排。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "队长向大家宣读了下一步的安排。"
       },
       {
@@ -5395,6 +7845,34 @@
     "title": "第十一册 · 第5课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他一下子就跳过了那条小水沟。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他一下子就跳过了那条小水沟。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他一下子就跳过了那条小水沟。"
+      },
+      {
         "char": "趴",
         "pinyin": "pā",
         "word": "趴下",
@@ -5407,6 +7885,20 @@
         "word": "砸开",
         "wordPinyin": "zá kāi",
         "sentence": "他一使劲，把水缸砸开了一个洞。"
+      },
+      {
+        "char": "梢",
+        "pinyin": "shāo",
+        "word": "末梢",
+        "wordPinyin": "mò shāo",
+        "sentence": "大树的末梢处又长出了新的枝叶。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "将军有一把锋利无比的宝刀。"
       },
       {
         "char": "迹",
@@ -5422,6 +7914,13 @@
     "title": "第十一册 · 第6课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "稠",
         "pinyin": "chóu",
         "word": "稠密",
@@ -5436,11 +7935,32 @@
         "sentence": "啊呀，真不巧，一分钟前他刚走了。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "啊呀，真不巧，一分钟前他刚走了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我在文具店里买了一把尺子。"
+      },
+      {
         "char": "跃",
         "pinyin": "yuè",
         "word": "跳跃",
         "wordPinyin": "tiào yuè",
         "sentence": "小鹿总是开心地在树林间跳跃。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我在文具店里买了一把尺子。"
       },
       {
         "char": "尺",
@@ -5456,11 +7976,11 @@
     "title": "第十一册 · 第7课",
     "chars": [
       {
-        "char": "解",
-        "pinyin": "jiě",
-        "word": "解开",
-        "wordPinyin": "jiě kāi",
-        "sentence": "心理医生慢慢解开了病人的心结。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "嘻",
@@ -5475,6 +7995,13 @@
         "word": "优秀",
         "wordPinyin": "yōu xiù",
         "sentence": "姐姐是班里数一数二的优秀学生。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "几个小伙伴一路蹦跳着下了山。"
       },
       {
         "char": "闹",
@@ -5504,18 +8031,18 @@
     "title": "第十一册 · 第8课",
     "chars": [
       {
-        "char": "砖",
-        "pinyin": "zhuān",
-        "word": "砖头",
-        "wordPinyin": "zhuān tóu",
-        "sentence": "小小的砖头可以盖起高高的大楼。"
+        "char": "人",
+        "pinyin": "rén",
+        "word": "大人",
+        "wordPinyin": "dà rén",
+        "sentence": "你一份，我一份，人人都有份。"
       },
       {
-        "char": "您",
-        "pinyin": "nín",
-        "word": "您好",
-        "wordPinyin": "nín hǎo",
-        "sentence": "见到叔叔阿姨应该主动说您好。"
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "好一座雄伟壮观、金碧辉煌的宫殿!"
       },
       {
         "char": "瓦",
@@ -5552,18 +8079,11 @@
     "title": "第十一册 · 第9课",
     "chars": [
       {
-        "char": "躲",
-        "pinyin": "duǒ",
-        "word": "躲猫猫",
-        "wordPinyin": "duǒ māo māo",
-        "sentence": "几个小伙伴在院子里玩躲猫猫。"
-      },
-      {
-        "char": "艳",
-        "pinyin": "yàn",
-        "word": "艳丽",
-        "wordPinyin": "yàn lì",
-        "sentence": "妈妈喜欢穿颜色艳丽的衣服。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "吴",
@@ -5585,6 +8105,20 @@
         "word": "抚摸",
         "wordPinyin": "fǔ mō",
         "sentence": "妈妈轻轻地抚摸着孩子的头。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一场冬雨后，地面上出现了一层薄冰。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一场冬雨后，地面上出现了一层薄冰。"
       }
     ]
   },
@@ -5593,11 +8127,11 @@
     "title": "第十一册 · 第10课",
     "chars": [
       {
-        "char": "迟",
-        "pinyin": "chí",
-        "word": "迟到",
-        "wordPinyin": "chí dào",
-        "sentence": "她早睡早起，上学从来不迟到。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "曲",
@@ -5607,6 +8141,13 @@
         "sentence": "我的耳边响起了一阵轻快的乐曲。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他希望以后成为一名优秀的鼓手。"
+      },
+      {
         "char": "尽",
         "pinyin": "jìn",
         "word": "尽头",
@@ -5614,11 +8155,18 @@
         "sentence": "在小路的尽头有一座小洋房。"
       },
       {
-        "char": "牵",
-        "pinyin": "qiān",
-        "word": "牵着",
-        "wordPinyin": "qiān zhe",
-        "sentence": "放牛娃牵着牛走在乡间小路上。"
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "在小路的尽头有一座小洋房。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "在小路的尽头有一座小洋房。"
       }
     ]
   },
@@ -5627,11 +8175,18 @@
     "title": "第十二册 · 第1课",
     "chars": [
       {
-        "char": "乎",
-        "pinyin": "hū",
-        "word": "似乎",
-        "wordPinyin": "sì hū",
-        "sentence": "听了妈妈的话，她似乎明白了很多。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他们又一次冲破了敌人的包围。"
       },
       {
         "char": "次",
@@ -5648,18 +8203,25 @@
         "sentence": "二胡可以拉出美妙的音乐。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "朋友要去远行，我祝他一路顺风。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "朋友要去远行，我祝他一路顺风。"
+      },
+      {
         "char": "稳",
         "pinyin": "wěn",
         "word": "安稳",
         "wordPinyin": "ān wěn",
         "sentence": "我心里七上八下，坐也坐不安稳。"
-      },
-      {
-        "char": "粗",
-        "pinyin": "cū",
-        "word": "粗细",
-        "wordPinyin": "cū xì",
-        "sentence": "竹林里有许多粗细不同的竹子。"
       }
     ]
   },
@@ -5668,11 +8230,11 @@
     "title": "第十二册 · 第2课",
     "chars": [
       {
-        "char": "纷",
-        "pinyin": "fēn",
-        "word": "纷飞",
-        "wordPinyin": "fēn fēi",
-        "sentence": "寒冬的北国，大雪纷飞，滴水成冰。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "烁",
@@ -5686,6 +8248,20 @@
         "pinyin": "qí",
         "word": "下棋",
         "wordPinyin": "xià qí",
+        "sentence": "爷爷常常跟他的老伙伴一起下棋。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "爷爷常常跟他的老伙伴一起下棋。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "爷爷常常跟他的老伙伴一起下棋。"
       },
       {
@@ -5703,6 +8279,20 @@
         "sentence": "前面的路不能走了，请止步。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "只要兄弟齐心，就一定能克服困难。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "只要兄弟齐心，就一定能克服困难。"
+      },
+      {
         "char": "克",
         "pinyin": "kè",
         "word": "克服",
@@ -5716,11 +8306,11 @@
     "title": "第十二册 · 第3课",
     "chars": [
       {
-        "char": "刻",
-        "pinyin": "kè",
-        "word": "刻刀",
-        "wordPinyin": "kè dāo",
-        "sentence": "古人用刻刀把文字刻在了竹子上。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "导",
@@ -5730,11 +8320,25 @@
         "sentence": "这种导弹的破坏力非常大。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个稻草人孤单地站在稻田里。"
+      },
+      {
         "char": "挑",
         "pinyin": "tiāo",
         "word": "挑选",
         "wordPinyin": "tiāo xuǎn",
         "sentence": "他精心挑选了几只肥羊送给了朋友。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "串珠被割断了，珠子滚落了一地。"
       },
       {
         "char": "脆",
@@ -5764,11 +8368,11 @@
     "title": "第十二册 · 第4课",
     "chars": [
       {
-        "char": "唤",
-        "pinyin": "huàn",
-        "word": "呼唤",
-        "wordPinyin": "hū huàn",
-        "sentence": "他在梦中不停地呼唤一个人的名字。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "帜",
@@ -5792,11 +8396,25 @@
         "sentence": "爸爸伸出双手把孩子高高托起。"
       },
       {
-        "char": "卖",
-        "pinyin": "mài",
-        "word": "卖出",
-        "wordPinyin": "mài chū",
-        "sentence": "今天老板卖出了二十多件衣服。"
+        "char": "胡",
+        "pinyin": "hú",
+        "word": "胡乱",
+        "wordPinyin": "hú luàn",
+        "sentence": "小孩子在外面不要胡乱讲话。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他在梦中不停地呼唤一个人的名字。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "他在梦中不停地呼唤一个人的名字。"
       },
       {
         "char": "伟",
@@ -5812,11 +8430,18 @@
     "title": "第十二册 · 第5课",
     "chars": [
       {
-        "char": "区",
-        "pinyin": "qū",
-        "word": "区域",
-        "wordPinyin": "qū yù",
-        "sentence": "这些植物是这片区域特有的。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一座楼，楼层高，白云飘在半中腰。"
       },
       {
         "char": "嫌",
@@ -5833,18 +8458,25 @@
         "sentence": "没有什么丹药可以让人长生不老。"
       },
       {
-        "char": "州",
-        "pinyin": "zhōu",
-        "word": "神州",
-        "wordPinyin": "shén zhōu",
-        "sentence": "神州大地，山河秀美，令人神往。"
-      },
-      {
         "char": "郊",
         "pinyin": "jiāo",
         "word": "郊区",
         "wordPinyin": "jiāo qū",
         "sentence": "越来越多的人搬到郊区去住了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只树懒正懒洋洋地趴在树枝上。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一只树懒正懒洋洋地趴在树枝上。"
       },
       {
         "char": "抽",
@@ -5859,6 +8491,13 @@
     "id": 116,
     "title": "第十二册 · 第6课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
       {
         "char": "徐",
         "pinyin": "xú",
@@ -5881,17 +8520,24 @@
         "sentence": "我家的小猫非常爱玩毛线团。"
       },
       {
-        "char": "尘",
-        "pinyin": "chén",
-        "word": "灰尘",
-        "wordPinyin": "huī chén",
-        "sentence": "窗户开了一夜，桌子上满是灰尘。"
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一进家门，我就听到了切菜的声音。"
       },
       {
         "char": "切",
         "pinyin": "qiē",
         "word": "切菜",
         "wordPinyin": "qiē cài",
+        "sentence": "一进家门，我就听到了切菜的声音。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "一进家门，我就听到了切菜的声音。"
       }
     ]
@@ -5901,11 +8547,11 @@
     "title": "第十二册 · 第7课",
     "chars": [
       {
-        "char": "醉",
-        "pinyin": "zuì",
-        "word": "喝醉",
-        "wordPinyin": "hē zuì",
-        "sentence": "这个人喝醉了，坐在地上唱起歌来。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "印",
@@ -5929,11 +8575,18 @@
         "sentence": "每个人都要学习一些火灾安全常识。"
       },
       {
-        "char": "含",
-        "pinyin": "hán",
-        "word": "含着",
-        "wordPinyin": "hán zhe",
-        "sentence": "小女孩的眼睛里含着闪闪的泪花。"
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "离离原上草，一岁一枯荣。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "离离原上草，一岁一枯荣。"
       },
       {
         "char": "宿",
@@ -5949,11 +8602,39 @@
     "title": "第十二册 · 第8课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "术",
+        "pinyin": "shù",
+        "word": "艺术",
+        "wordPinyin": "yì shù",
+        "sentence": "舞蹈是表现人体美的一门艺术。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "墙边停放着一辆陈旧的自行车。"
+      },
+      {
         "char": "陈",
         "pinyin": "chén",
         "word": "陈旧",
         "wordPinyin": "chén jiù",
         "sentence": "墙边停放着一辆陈旧的自行车。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "游泳初学者一定要在浅水区练习。"
       },
       {
         "char": "浅",
@@ -5983,6 +8664,20 @@
     "title": "第十二册 · 第9课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
         "char": "扎",
         "pinyin": "zhā",
         "word": "扎手",
@@ -5995,13 +8690,6 @@
         "word": "扁豆",
         "wordPinyin": "biǎn dòu",
         "sentence": "他在地里种了很多扁豆，绿油油的。"
-      },
-      {
-        "char": "沿",
-        "pinyin": "yán",
-        "word": "沿着",
-        "wordPinyin": "yán zhe",
-        "sentence": "泉水沿着山下的洞口流了出来。"
       },
       {
         "char": "丛",
@@ -6038,6 +8726,20 @@
     "title": "第十二册 · 第10课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一位军官正在给他的部队下命令。"
+      },
+      {
         "char": "部",
         "pinyin": "bù",
         "word": "部队",
@@ -6050,6 +8752,20 @@
         "word": "使劲",
         "wordPinyin": "shǐ jìn",
         "sentence": "再使劲推一把，车子就能发动了。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "平静的湖面像一颗碧绿的宝石。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "平静的湖面像一颗碧绿的宝石。"
       },
       {
         "char": "奔",
@@ -6072,11 +8788,11 @@
     "title": "第十三册 · 第1课",
     "chars": [
       {
-        "char": "甩",
-        "pinyin": "shuǎi",
-        "word": "甩卖",
-        "wordPinyin": "shuǎi mài",
-        "sentence": "商场里有一个店铺在甩卖商品。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "拦",
@@ -6086,11 +8802,32 @@
         "sentence": "自大是成长路上的拦路虎。"
       },
       {
-        "char": "茶",
-        "pinyin": "chá",
-        "word": "花茶",
-        "wordPinyin": "huā chá",
-        "sentence": "奶奶喜欢喝花茶。"
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "商场里有一个店铺在甩卖商品。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "商场里有一个店铺在甩卖商品。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "商场里有一个店铺在甩卖商品。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "商场里有一个店铺在甩卖商品。"
       },
       {
         "char": "刺",
@@ -6106,6 +8843,13 @@
     "title": "第十三册 · 第2课",
     "chars": [
       {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
         "char": "扇",
         "pinyin": "shàn",
         "word": "扇子",
@@ -6113,11 +8857,46 @@
         "sentence": "夏天要用扇子扇风。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "表演一结束，观众开始鼓掌。"
+      },
+      {
         "char": "虽",
         "pinyin": "suī",
         "word": "虽然",
         "wordPinyin": "suī rán",
         "sentence": "虽然山很高，但我们还是爬上去了!"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "动物园里有一只非常凶猛的老虎。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "贵州是中国的一个省。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "贵州是中国的一个省。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "经过评比，姐姐得了认字大赛第一名。"
       },
       {
         "char": "钱",
@@ -6133,11 +8912,18 @@
     "title": "第十三册 · 第3课",
     "chars": [
       {
-        "char": "刷",
-        "pinyin": "shuā",
-        "word": "印刷",
-        "wordPinyin": "yìn shuā",
-        "sentence": "印刷术是我国的伟大发明。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "洗",
+        "pinyin": "xǐ",
+        "word": "擦洗",
+        "wordPinyin": "cā xǐ",
+        "sentence": "妈妈正在擦洗桌子。"
       },
       {
         "char": "杉",
@@ -6168,6 +8954,20 @@
         "sentence": "山上遍地都是野花。"
       },
       {
+        "char": "检",
+        "pinyin": "jiǎn",
+        "word": "体检",
+        "wordPinyin": "tǐ jiǎn",
+        "sentence": "我们每年都会体检。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "山上有一片美丽的白桦林。"
+      },
+      {
         "char": "旅",
         "pinyin": "lǚ",
         "word": "旅途",
@@ -6181,11 +8981,11 @@
     "title": "第十三册 · 第4课",
     "chars": [
       {
-        "char": "裙",
-        "pinyin": "qún",
-        "word": "裙子",
-        "wordPinyin": "qún zi",
-        "sentence": "妈妈穿着一条粉色的裙子。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "脖",
@@ -6193,6 +8993,13 @@
         "word": "脖子",
         "wordPinyin": "bó zi",
         "sentence": "天鹅的脖子又长又好看。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "小白不见了，猜一猜他藏在哪里了?"
       },
       {
         "char": "猜",
@@ -6209,6 +9016,34 @@
         "sentence": "爸爸的手臂很壮实。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我有一面好看的小镜子。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我有一面好看的小镜子。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我有一面好看的小镜子。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我有一面好看的小镜子。"
+      },
+      {
         "char": "戴",
         "pinyin": "dài",
         "word": "佩戴",
@@ -6221,6 +9056,20 @@
     "id": 125,
     "title": "第十三册 · 第5课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我家门前有一棵梧桐树。"
+      },
       {
         "char": "幅",
         "pinyin": "fú",
@@ -6236,6 +9085,27 @@
         "sentence": "我们给英雄送了一面锦旗。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我们给英雄送了一面锦旗。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我们给英雄送了一面锦旗。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我家门前有一个大池塘。一个。"
+      },
+      {
         "char": "麦",
         "pinyin": "mài",
         "word": "麦子",
@@ -6249,11 +9119,25 @@
     "title": "第十三册 · 第6课",
     "chars": [
       {
-        "char": "泡",
-        "pinyin": "pào",
-        "word": "泡泡",
-        "wordPinyin": "pào pào",
-        "sentence": "我喜欢在公园里吹泡泡。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "池塘里有一只小乌龟。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "池塘里有一只小乌龟。"
       },
       {
         "char": "舌",
@@ -6263,11 +9147,32 @@
         "sentence": "变色龙的舌头很长。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "池塘里有一只小乌龟。"
+      },
+      {
         "char": "邻",
         "pinyin": "lín",
         "word": "邻居",
         "wordPinyin": "lín jū",
         "sentence": "我的邻居是个热心的老奶奶。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "池塘里有一只小乌龟。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "池塘里有一只小乌龟。"
       },
       {
         "char": "瓢",
@@ -6283,17 +9188,24 @@
     "title": "第十三册 · 第7课",
     "chars": [
       {
-        "char": "毁",
-        "pinyin": "huǐ",
-        "word": "毁灭",
-        "wordPinyin": "huǐ miè",
-        "sentence": "这个美丽的地方被地震毁灭了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "窝",
         "pinyin": "wō",
         "word": "鸟窝",
         "wordPinyin": "niǎo wō",
+        "sentence": "树上有一个鸟窝。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
         "sentence": "树上有一个鸟窝。"
       },
       {
@@ -6309,6 +9221,13 @@
         "word": "曹丘",
         "wordPinyin": "cáo qiū",
         "sentence": "曹丘是一个非常少见的姓氏。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我有一个小巧玲珑的工艺品。"
       },
       {
         "char": "傻",
@@ -6331,11 +9250,11 @@
     "title": "第十三册 · 第8课",
     "chars": [
       {
-        "char": "翠",
-        "pinyin": "cuì",
-        "word": "翠绿",
-        "wordPinyin": "cuì lǜ",
-        "sentence": "小羊们正在翠绿的草原上吃草。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "拨",
@@ -6359,6 +9278,20 @@
         "sentence": "爷爷有一根精美的马鞭。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一群大象在咕咚咕咚地喝水。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一群大象在咕咚咕咚地喝水。"
+      },
+      {
         "char": "掰",
         "pinyin": "bāi",
         "word": "掰开",
@@ -6371,6 +9304,13 @@
         "word": "鞭炮",
         "wordPinyin": "biān pào",
         "sentence": "过年的时候要放鞭炮。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一群大象在咕咚咕咚地喝水。"
       }
     ]
   },
@@ -6378,6 +9318,20 @@
     "id": 129,
     "title": "第十三册 · 第9课",
     "chars": [
+      {
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "锻造是一种加工方法。"
+      },
       {
         "char": "锻",
         "pinyin": "duàn",
@@ -6400,6 +9354,13 @@
         "sentence": "幼儿园里有好多小朋友。"
       },
       {
+        "char": "意",
+        "pinyin": "yì",
+        "word": "意义",
+        "wordPinyin": "yì yì",
+        "sentence": "我们过了一个有意义的夏天。"
+      },
+      {
         "char": "迁",
         "pinyin": "qiān",
         "word": "迁就",
@@ -6412,6 +9373,13 @@
         "word": "开支",
         "wordPinyin": "kāi zhī",
         "sentence": "妈妈会记下家里的开支。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "我们过了一个有意义的夏天。"
       }
     ]
   },
@@ -6420,11 +9388,11 @@
     "title": "第十三册 · 第10课",
     "chars": [
       {
-        "char": "词",
-        "pinyin": "cí",
-        "word": "诗词",
-        "wordPinyin": "shī cí",
-        "sentence": "小白很聪明，会背很多诗词了。"
+        "char": "三",
+        "pinyin": "sān",
+        "word": "三个",
+        "wordPinyin": "sān gè",
+        "sentence": "三个。"
       },
       {
         "char": "爬",
@@ -6434,6 +9402,13 @@
         "sentence": "我和妈妈准备去爬山。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
         "char": "辛",
         "pinyin": "xīn",
         "word": "辛苦",
@@ -6441,11 +9416,32 @@
         "sentence": "农民伯伯劳动非常辛苦。"
       },
       {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
+      },
+      {
         "char": "具",
         "pinyin": "jù",
         "word": "玩具",
         "wordPinyin": "wán jù",
         "sentence": "弟弟有好多好玩的玩具。"
+      },
+      {
+        "char": "一",
+        "pinyin": "yī",
+        "word": "一个",
+        "wordPinyin": "yī gè",
+        "sentence": "一个。"
       },
       {
         "char": "耐",
