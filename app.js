@@ -235,7 +235,8 @@
     var emoji = (window.PICTO_EMOJI || {})[ch];
     var data = (window.PICTOGRAPHS || {})[ch];
     var preferSvg = (window.PICTO_PREFER_SVG || []).indexOf(ch) >= 0;
-    if (preferSvg && data) {
+    var hasArt = (window.PICTO_HAS_ART || []).indexOf(ch) >= 0;
+    if (preferSvg && hasArt && data) {
       imgs.innerHTML = data.svg;
     } else if (emoji) {
       imgs.innerHTML = '<span class="pictograph-emoji">' + emoji + '</span>';
