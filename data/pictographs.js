@@ -848,5 +848,11 @@
   P['明'] = { svg: svg('<circle cx="32" cy="40" r="16" fill="' + Y + '"/><path d="M62 24 a16 16 0 1 0 0 32 a13 13 0 1 1 0 -32z" fill="#B8C4D6"/><text x="50" y="86" font-size="12" fill="' + DK + '" text-anchor="middle">日 + 月 = 明亮</text>'), hint: '太阳和月亮都发光，就是「明」' };
   P['尖'] = { svg: svg('<polygon points="50,16 24,64 76,64" fill="' + O + '"/><rect x="24" y="64" width="52" height="8" rx="3" fill="' + BR + '"/><text x="50" y="92" font-size="11" fill="' + DK + '" text-anchor="middle">下面大、上面小 = 尖</text>'), hint: '上小下大，就是「尖」' };
   P['尘'] = { svg: svg('<g fill="#B9BEC6"><circle cx="34" cy="62" r="7"/><circle cx="52" cy="68" r="6"/><circle cx="66" cy="60" r="8"/><circle cx="44" cy="52" r="4"/></g><text x="50" y="34" font-size="24" fill="' + DK + '" text-anchor="middle">小</text><text x="50" y="90" font-size="11" fill="' + DK + '" text-anchor="middle">小小的土 = 灰尘</text>'), hint: '小小的土就是「尘」' };
+  P['绿'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">绿</text>'), hint: '青草和树叶的颜色，就是「绿」' };
+  P['备'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">备</text>'), hint: '准备好书包，就是「备」' };
+  P['仔'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">仔</text>'), hint: '仔细小心，就是「仔」' };
+  P['弹'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">弹</text>'), hint: '弹拨琴弦，就是「弹」' };
+  P['盛'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">盛</text>'), hint: '盛一碗饭，就是「盛」' };
+  P['旅'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">旅</text>'), hint: '背着行李去旅行，就是「旅」' };
   window.PICTOGRAPHS = P;
 })();
