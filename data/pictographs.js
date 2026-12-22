@@ -854,5 +854,6 @@
   P['弹'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">弹</text>'), hint: '弹拨琴弦，就是「弹」' };
   P['盛'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">盛</text>'), hint: '盛一碗饭，就是「盛」' };
   P['旅'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">旅</text>'), hint: '背着行李去旅行，就是「旅」' };
+  P['了'] = { svg: svg('<circle cx="50" cy="50" r="30" fill="#DFF0C8"/><text x="50" y="50" font-size="42" fill="#4A4256" text-anchor="middle" dominant-baseline="central">了</text>'), hint: '表示动作完成了，就是「了」' };
   window.PICTOGRAPHS = P;
 })();
