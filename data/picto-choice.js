@@ -1,9 +1,6 @@
 (function () {
-  // For most characters the full-color emoji is the most recognizable picture.
-  // A handful of characters are better explained by their hand-drawn etymology
-  // illustration (e.g. 好 = 女+子, 回 = a box within a box). Those are listed here.
-  window.PICTO_PREFER_SVG = [
-    '好', '男', '回', '子', '见', '巴', '比', '分', '连', '干',
-    '出', '立', '看', '休', '从', '众', '林', '森', '本', '末'
-  ];
+  // Characters whose shape/meaning is best taught by the hand-drawn etymology art.
+  // Only characters with a genuine hand-drawn illustration are listed.
+  window.PICTO_HAS_ART = ["一","二","三","人","大","小","山","上","下","个","雨","天","羊","只","车","开","火","门","口","月","有","牛","里","在","水","风","中","头","田","土","日","白","女","刀","马","手","出","王","子","儿","木","鸟","米","云","伞","鱼","瓜","气","飞","虫","电","石","少","问","好","来","玉","去","回","多","早","巴","男","坐","父","工","力","不","干","几","打","四","果","五","六","闪","的","花","朵","比","午","面","连","元","高","包","文","分","平","我","丁","厂","笑","着","目","见","兔","禾","是","明","尖","休","本","尘","从","众","末"];
+  window.PICTO_PREFER_SVG = ["一","二","三","小","大","上","下","中","回","出","开","坐","见","山","水","月","火","田","土","云","雨","电","石","禾","口","门","刀","手","目","头","日","少","多","不","平","分","比","巴","子","女","男","好","从","众","休","本","末","早","午","闪","几","四","五","六","明","尖","尘"];
 })();
